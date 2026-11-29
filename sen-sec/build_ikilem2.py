@@ -23,6 +23,7 @@ body{{margin:0;width:{W}px;height:{H}px;overflow:hidden;background:{T['bg']};col
 .big{{position:absolute;top:470px;left:60px;right:60px;text-align:center;font:400 150px/1.02 Anton;text-shadow:0 8px 0 #000}}
 .mid{{position:absolute;top:1000px;left:70px;right:70px;text-align:center;font:500 60px/1.3 Oswald}}"""
 if YATAY: CSS += """.top{top:30px;font-size:56px}.tag{top:110px}.panel{top:180px!important;height:760px;width:820px}.a{left:60px;right:auto}.b{left:auto;right:60px}.opt{font-size:100px}.veya{top:450px;width:200px;height:200px;line-height:200px}.cnt{top:960px;width:100px;height:100px}.big{top:180px}.mid{top:560px}"""
+TMP = "tmp_" + os.path.splitext(os.path.basename(cfg["out"]))[0]
 R = cfg["rounds"]; N = len(R)
 def page(i, show_b):
     a, sa, b, sb = R[i]
@@ -36,35 +37,45 @@ def page(i, show_b):
             + ("<div class='cnt'></div>" if show_b else "") + "</body></html>")
 outro = (f"<html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='big'>SEN NE<br>SEÇTİN?</div>"
          f"<div class='mid'>Yorumlara yaz:<br><span style='font:400 110px Anton;color:{T['acc']};letter-spacing:8px'>A B B A B</span><br>{cfg.get('soru','Hangisi en zordu?')} 👇</div></body></html>")
-os.makedirs("tmp2", exist_ok=True)
+os.makedirs(TMP, exist_ok=True)
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={"width": W, "height": H})
     def shot(h, path): pg.set_content(h); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(150); pg.screenshot(path=path)
-    for i in range(N): shot(page(i, False), f"tmp2/r{i}a.png"); shot(page(i, True), f"tmp2/r{i}b.png")
-    shot(outro, "tmp2/out.png"); br.close()
+    for i in range(N): shot(page(i, False), f"{TMP}/r{i}a.png"); shot(page(i, True), f"{TMP}/r{i}b.png")
+    shot(outro, f"{TMP}/out.png"); br.close()
 PRE, RD, OUT = 0.5, 4.0, 2.6   # A tek başına 0.5 sn, sonra B gelir + 4 sn sayaç
 clips = []
 def clip(img, d, extra="", name=None):
-    fr = round(d * FPS); out = f"tmp2/{name}.mp4"
+    fr = round(d * FPS); out = f"{TMP}/{name}.mp4"
     vf = f"scale={W*2}:{H*2},zoompan=z='1+0.03*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={fr}:s={W}x{H}:fps={FPS}{extra},format=yuv420p"
     subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-loop","1","-i",img,"-vf",vf,"-frames:v",str(fr),"-r",str(FPS),"-c:v","libx264","-preset","veryfast","-crf","18",out],check=True)
     clips.append(out)
 for i in range(N):
-    clip(f"tmp2/r{i}a.png", PRE, name=f"c{i}a")
-    clip(f"tmp2/r{i}b.png", RD, extra=(f",drawtext=fontfile=fonts/Anton.ttf:text='%{{eif\\:ceil({RD}-t)\\:d}}':fontsize=96:fontcolor=black:x=(w-tw)/2:y={1010 if YATAY else 1725}-th/2"), name=f"c{i}b")
-clip("tmp2/out.png", OUT, name="cout")
-open("tmp2/list.txt","w").write("".join(f"file '{os.path.basename(c)}'\n" for c in clips))
-subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i","tmp2/list.txt","-c","copy","tmp2/raw.mp4"],check=True)
+    clip(f"{TMP}/r{i}a.png", PRE, name=f"c{i}a")
+    clip(f"{TMP}/r{i}b.png", RD, extra=(f",drawtext=fontfile=fonts/Anton.ttf:text='%{{eif\\:ceil({RD}-t)\\:d}}':fontsize=96:fontcolor=black:x=(w-tw)/2:y={1010 if YATAY else 1725}-th/2"), name=f"c{i}b")
+clip(f"{TMP}/out.png", OUT, name="cout")
+open(f"{TMP}/list.txt","w").write("".join(f"file '{os.path.basename(c)}'\n" for c in clips))
+subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",f"{TMP}/list.txt","-c","copy",f"{TMP}/raw.mp4"],check=True)
 TOTAL = N*(PRE+RD)+OUT; starts=[i*(PRE+RD) for i in range(N)]
+if N > 12:  # uzun video: turlar periyodik -> tek periyotluk ifade (hızlı)
+    P_ = PRE+RD; E_ = N*P_
+    whoosh_p = f"if(lt(t,{E_}),if(between(mod(t,{P_}),{PRE},{PRE+0.25}),0.25*sin(2*PI*(300+2400*(mod(t,{P_})-{PRE}))*t)*exp(-10*(mod(t,{P_})-{PRE})),0),0)"
+    ding_p = f"if(lt(t,{E_}),if(lt(mod(t,{P_}),0.6),(0.32*sin(2*PI*880*t)+0.18*sin(2*PI*1320*t))*exp(-7*mod(t,{P_})),0),if(between(t,{E_},{E_+0.6}),(0.32*sin(2*PI*880*t)+0.18*sin(2*PI*1320*t))*exp(-7*(t-{E_})),0))"
+    tick_p = f"if(lt(t,{E_})*gte(mod(t,{P_}),{PRE}),0.26*sin(2*PI*1900*t)*exp(-60*mod(mod(t,{P_})-{PRE},1))*lt(mod(mod(t,{P_})-{PRE},1),0.08),0)"
+    starts = []
 whoosh = "+".join(f"if(between(t,{s+PRE},{s+PRE+0.25}),0.25*sin(2*PI*(300+2400*(t-{s+PRE}))*t)*exp(-10*(t-{s+PRE})),0)" for s in starts)
 ding = "+".join(f"if(between(t,{s},{s+0.6}),(0.32*sin(2*PI*880*t)+0.18*sin(2*PI*1320*t))*exp(-7*(t-{s})),0)" for s in starts+[TOTAL-OUT])
 tick = "+".join(f"if(between(t,{s+PRE},{s+PRE+RD}),0.26*sin(2*PI*1900*t)*exp(-60*mod(t-{s+PRE},1))*lt(mod(t-{s+PRE},1),0.08),0)" for s in starts)
+if N > 12: whoosh, ding, tick = whoosh_p, ding_p, tick_p
 if cfg.get("tema") == "gerilim":
     base = "0.30*sin(2*PI*50*t)*(exp(-14*mod(t,0.85))+0.8*exp(-14*mod(t-0.22,0.85))*gt(mod(t,0.85),0.22))+0.06*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.15*t))"
 else:
     base = "(0.05*sin(2*PI*261.6*t)+0.04*sin(2*PI*329.6*t)+0.04*sin(2*PI*392*t))*(0.7+0.3*sin(2*PI*0.2*t))+0.22*sin(2*PI*55*t)*exp(-9*mod(t,0.5))"
 subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","lavfi","-i",f"aevalsrc='{base}+{whoosh}+{ding}+{tick}':s=44100:d={TOTAL}",
-                "-af",f"afade=t=out:st={TOTAL-0.8}:d=0.8,volume=0.9","-ac","2","-c:a","aac","-b:a","160k","tmp2/m.m4a"],check=True)
-subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-i","tmp2/raw.mp4","-i","tmp2/m.m4a","-c:v","libx264","-preset","veryfast","-crf","23",
-                "-maxrate","6M","-bufsize","12M","-pix_fmt","yuv420p","-c:a","copy","-shortest","-movflags","+faststart",cfg["out"]],check=True)
-subprocess.run(["rm","-rf","tmp2"]); print("ok", cfg["out"], TOTAL)
+                "-af",f"afade=t=out:st={TOTAL-0.8}:d=0.8,volume=0.9","-ac","2","-c:a","aac","-b:a","160k",f"{TMP}/m.m4a"],check=True)
+ABONE = (f"drawbox=x=0:y=ih-150:w=iw:h=110:color=red@0.92:t=fill:enable='between(t,28,35)+gt(t,{TOTAL-OUT})',"
+         f"drawtext=fontfile=fonts/Anton.ttf:text='ABONE OL - HER GÜN YENİ SEÇİM':fontsize=70:fontcolor=white:x=(w-tw)/2:y=h-140:enable='between(t,28,35)+gt(t,{TOTAL-OUT})'")
+subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-i",f"{TMP}/raw.mp4","-i",f"{TMP}/m.m4a","-c:v","libx264","-preset","veryfast","-crf",str(cfg.get("crf",23)),
+                "-maxrate",cfg.get("maxrate","6M"),"-bufsize","12M"]+(["-vf",ABONE] if cfg.get("abone") else [])+[
+                "-pix_fmt","yuv420p","-c:a","copy","-shortest","-movflags","+faststart",cfg["out"]],check=True)
+subprocess.run(["rm","-rf",TMP]); print("ok", cfg["out"], TOTAL)
