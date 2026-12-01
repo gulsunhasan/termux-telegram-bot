@@ -57,6 +57,9 @@ with sync_playwright() as p:
     for i in range(N): shot(opt(i, False), f"{TMP}/o{i}a.png"); shot(opt(i, True), f"{TMP}/o{i}b.png")
     br.close()
 HK, IN, AM, GR = 2.4, 2.4, 4.0, 4.0
+SU = cfg.get("sure")  # sesli sürüm: {"hk":s,"in":[..N],"am":[..N],"gr":s} — ses süresine göre (sure_hesapla.py)
+INs = SU["in"] if SU else [IN]*N; AMs = SU["am"] if SU else [AM]*N
+if SU: HK, GR = SU["hk"], SU["gr"]
 clips = []
 def clip(img, d, name, zoom=0.04):
     fr = round(d * FPS); out = f"{TMP}/{name}.mp4"
@@ -64,20 +67,20 @@ def clip(img, d, name, zoom=0.04):
     subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-loop","1","-i",img,"-vf",vf,"-frames:v",str(fr),"-r",str(FPS),"-c:v","libx264","-preset","veryfast","-crf","18",out], check=True)
     clips.append(out)
 clip(f"{TMP}/h.png", HK, "ch", 0.06)
-for i in range(N): clip(f"{TMP}/o{i}a.png", IN, f"c{i}a"); clip(f"{TMP}/o{i}b.png", AM, f"c{i}b", 0.03)
+for i in range(N): clip(f"{TMP}/o{i}a.png", INs[i], f"c{i}a"); clip(f"{TMP}/o{i}b.png", AMs[i], f"c{i}b", 0.03)
 clip(f"{TMP}/g.png", GR, "cg", 0.02)
 open(f"{TMP}/list.txt", "w").write("".join(f"file '{os.path.basename(c)}'\n" for c in clips))
 subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","concat","-safe","0","-i",f"{TMP}/list.txt","-c","copy",f"{TMP}/raw.mp4"], check=True)
-TOTAL = HK + N*(IN+AM) + GR
-opts = [HK + i*(IN+AM) for i in range(N)]
+TOTAL = HK + sum(INs) + sum(AMs) + GR
+opts = [HK + sum(INs[:i]) + sum(AMs[:i]) for i in range(N)]
 pop = "+".join(f"if(between(t,{s},{s+0.5}),(0.3*sin(2*PI*660*t)+0.2*sin(2*PI*990*t))*exp(-8*(t-{s})),0)" for s in opts + [TOTAL-GR])
-stamp = "+".join(f"if(between(t,{s+IN},{s+IN+0.7}),0.45*sin(2*PI*(140-60*(t-{s+IN}))*t)*exp(-6*(t-{s+IN}))+0.12*sin(2*PI*233*t)*exp(-5*(t-{s+IN})),0)" for s in opts)
+stamp = "+".join(f"if(between(t,{s+IN},{s+IN+0.7}),0.45*sin(2*PI*(140-60*(t-{s+IN}))*t)*exp(-6*(t-{s+IN}))+0.12*sin(2*PI*233*t)*exp(-5*(t-{s+IN})),0)" for s, IN in zip(opts, INs))
 if cfg.get("tema") == "gerilim":
     base = "0.28*sin(2*PI*50*t)*(exp(-14*mod(t,0.85))+0.8*exp(-14*mod(t-0.22,0.85))*gt(mod(t,0.85),0.22))+0.06*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.15*t))"
 else:
     base = "(0.045*sin(2*PI*293.7*t)+0.035*sin(2*PI*370*t)+0.035*sin(2*PI*440*t))*(0.7+0.3*sin(2*PI*0.25*t))+0.2*sin(2*PI*62*t)*exp(-10*mod(t,0.42))+0.05*sin(2*PI*1760*t)*exp(-40*mod(t+0.21,0.42))"
 subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","lavfi","-i",f"aevalsrc='{base}+{pop}+{stamp}':s=44100:d={TOTAL}",
-                "-af",f"afade=t=out:st={TOTAL-0.8}:d=0.8,volume=0.9","-ac","2","-c:a","aac","-b:a","160k",f"{TMP}/m.m4a"], check=True)
+                "-af",f"afade=t=out:st={TOTAL-0.8}:d=0.8,volume={cfg.get('muzik',0.9)}","-ac","2","-c:a","aac","-b:a","160k",f"{TMP}/m.m4a"], check=True)
 subprocess.run(["ffmpeg","-hide_banner","-loglevel","error","-y","-i",f"{TMP}/raw.mp4","-i",f"{TMP}/m.m4a","-c:v","libx264","-preset","veryfast","-crf","23",
                 "-maxrate","6M","-bufsize","12M","-pix_fmt","yuv420p","-c:a","copy","-shortest","-movflags","+faststart",
                 os.path.join("out", cfg["out"])], check=True)

@@ -1,0 +1,66 @@
+{
+ "out": "amasi_var_2_yemek.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "1 YIL<br>BEDAVA YEMEK 🍽️",
+ "hook_alt": "Ama her birinin bir AMA'sı var 😏",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "🍕",
+   "PİZZA",
+   "her gün, istediğin malzeme",
+   "AMA hep soğuk geliyor"
+  ],
+  [
+   "🥙",
+   "DÖNER",
+   "dürüm ya da porsiyon",
+   "AMA her seferinde bol soğanlı"
+  ],
+  [
+   "🍲",
+   "ANNE YEMEĞİ",
+   "her gün sıcacık",
+   "AMA her lokmada \"evlen artık\" sorusu"
+  ],
+  [
+   "🍣",
+   "SUŞİ",
+   "en lüks restoranda",
+   "AMA çatal yok, sadece çubuk"
+  ]
+ ],
+ "metin": {
+  "hk": "Bir yıl bedava yemek! Ama her birinin bir aması var.",
+  "in": [
+   "Bir: pizza...",
+   "İki: döner...",
+   "Üç: anne yemeği...",
+   "Dört: suşi..."
+  ],
+  "am": [
+   "ama hep soğuk geliyor.",
+   "ama her seferinde bol soğanlı.",
+   "ama her lokmada evlen artık sorusu.",
+   "ama çatal yok, sadece çubuk!"
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.16,
+  "in": [
+   1.3,
+   1.3,
+   1.67,
+   1.3
+  ],
+  "am": [
+   1.96,
+   2.55,
+   2.91,
+   2.4
+  ],
+  "gr": 4.39
+ }
+}
