@@ -1,0 +1,86 @@
+---
+name: sen-sec-video
+description: Hasan Gülsün'ün "Sen Seç TV" YouTube kanalı ve Instagram hesapları için günlük Shorts + haftalık uzun video üretme, Canva kapağı, Celil sesi, yükleme, yorum cevaplama ve analiz kuralları. Günlük video görevi çalışırken veya Hasan kanal/video işi istediğinde kullan.
+---
+
+# Sen Seç TV — günlük video işi
+
+Hasan'a HER ZAMAN Türkçe ve KISA yaz (rapor en fazla 3 satır). Yükleme, paylaşma ve kanal adına yorum cevaplama izni var; ayrıca onay isteme. YouTube videoları HER ZAMAN herkese açık. Senaryo ve görselleri sen yazarsın. Ücretsiz/robotik ses (Piper vb.) KULLANMA; ses her zaman ElevenLabs "Celil".
+
+Hedef: 500 → 1.000 abone + YouTube Partner. 1 Şubat 2027'den sonra: 8.000 saat UZUN video izlenmesi/365 gün (Shorts ile 20M gerçekçi değil). Yol: abone getiren Shorts + izlenme saati getiren uzun videolar (8-12 dk).
+
+## Hesaplar
+- YouTube: kanal UCFOjPnudeCecAcm5-kcioFA (Windsor hesap "131313")
+- Instagram @gece.kuryesi.tv: vidIQ 28128842073458491, Windsor 17841477214810878
+- Instagram @karaadafeneri: vidIQ 28415679061439004
+- Repo: github.com/gulsunhasan/termux-telegram-bot, dal `video-assets`, klasör `sen-sec/`
+
+## Program
+| Video | Saat (İstanbul) | Hedef |
+|---|---|---|
+| 1 GERİLİM | bugün 20:00 | YouTube + @gece.kuryesi.tv |
+| 2 POPÜLER | bugün 20:20 | YouTube + @karaadafeneri |
+| 3 EKSTRA | ertesi gün 13:00 | sadece YouTube |
+| Uzun 1 | Pazar 21:00 | "Hangisini Seçerdin? 100 Zor Seçim 🤯 #N" (build_ikilem2 yatay, 100-130 tur) |
+| Uzun 2 | Çarşamba 21:00 | sırayla: a) "En Zor 50 Yemek Seçimi" → c) "Gerilim İkilemleri 50 Soru" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
+
+Haftalık dağılım:
+- Video 1: 3× Gerilim İkilemi (sessiz), 2× AMA'SI VAR gerilim, 1× Son Vagon #N (sesli; sıradaki #5; #4 seçimi A telsize cevap ver / B telsizi raylara at), 1× Gece Kuryesi Bölüm 5 (sesli, SADECE @gece.kuryesi.tv; o gün YouTube 20:00 yok; Emre, Serkan, Elif; 4. bölüm seçimi A depoya git / B paketi Elif'le aç).
+- Video 2: 3× AMA'SI VAR günlük (sesli öncelikli), 3× "Hangisini Seçerdin? #N" sezon/gündem, 1× tarih (Atatürk, tarihleri doğrula) / "Bir Gün … Olsan" / telefon ipucu (build_ipucu.py).
+- Video 3: AMA'SI VAR / ikilem (1-2'den farklı sorular) / telefon ipucu, dönüşümlü.
+
+Kurallar: Bir video ASLA iki Instagram hesabına birden gitmez. Aynı hesaba giden videolar arası ≥20 dk. Gece Kuryesi YouTube'a yüklenmez. Kara Ada Feneri bırakıldı.
+
+## 1. Kontrol (ücretsiz)
+`vidiq_social_post_list` (bugün → 6 gün sonrası). Planlı olanı tekrar yapma, sadece eksikleri yap. Uzun video günü değilse uzun video yapma. `vidiq_balance`, `ElevenLabs account_get_usage`.
+
+Kredi kuralı: 21 Aralık'a kadar günlük vidIQ harcaması ≤ (toplam − 150) / kalan gün; 150'nin altına inme. HyperFrames ve vidIQ seslendirmesi yok.
+
+## 2. Üretim
+Çalışma: `git fetch origin video-assets && git worktree add -f ../va origin/video-assets`. Önce `sen-sec/sorular_kullanilan.txt` dosyasını oku (tekrar yok), sonra kullandıklarını sona ekle.
+
+- **İkilem:** `python3 build_ikilem2.py cfg.json` → çıktıyı `out/`'a taşı. cfg: `{"out","tema":"gunluk|gerilim","ust","soru","rounds":[["A","A alt","B","B alt"],…]}`, uzun video için `"format":"yatay","baslik"`. Satır kırmak için `<br>`.
+- **AMA'SI VAR:** `python3 build_secim4.py cfg.json` → `out/` (sessiz 32 sn). cfg: `{"out","tema","hook":"2 kısa satır<br>…","hook_alt","soru","secenekler":[["emoji","AD ≤12 harf","artısı","AMA bedeli"]×4],"bilgi":"tek cümle DOĞRU bilgi"}`. Örnekler: s4_ev.json, s4_otoban.json, s4_yemek.json (sesli).
+- **Kalite:** İlk kare en güçlü an olsun. Shorts 23-35 sn, her 2-4 sn görüntü değişsin. Render sonrası ffmpeg ile 3 kare çıkarıp bak; taşma veya üst üste binme varsa metni kısaltıp yeniden render et.
+- **Konular:** Türkiye'nin günlük hayatı, sezon ve gündem (kış, yılbaşı, karne, maaş günü…). Esprili ya da ürpertici olsun, kırıcı olmasın. Siyaset, gerçek kişi, marka, telif yok.
+- **Barındırma:** `git add -f sen-sec/out/X.mp4` + cfg + sorular dosyası. Commit: `-c user.name=gulsunhasan -c user.email=gulsunhasan@users.noreply.github.com`, sonra `git push origin HEAD:video-assets`. Link: `https://raw.githubusercontent.com/gulsunhasan/termux-telegram-bot/video-assets/sen-sec/out/X.mp4`. Boyut 100 MB altında (uzun videoda crf 26-28). Sonunda worktree'yi kaldır.
+
+## 3. Celil sesi (günde EN FAZLA 1 sesli Shorts)
+Sırayla öncelik: Son Vagon / Gece Kuryesi, yoksa AMA'SI VAR. Bütçe: ayda 10.000 karakter, 22 Aralık'ta yenilenir. Kalan 800'ün altındaysa sesli yapma. Metin ≤300 karakter.
+1. cfg'ye `"muzik":0.35,"metin":{"hk","in":["Bir: …"×4],"am":["ama …"×4],"gr":"Sen hangisini seçerdin? Numaranı yorumlara yaz!"}` ekle. Okunacak metin: hk + (in, am sırayla) + gr.
+2. `ElevenLabs creative_generate_speech` (voice_id `Zpbxhg6LG47cY8y5BJrf`, model `eleven_v4`, generations_count 1; asla tekrar çağırma) → `creative_get_flow_run_status` ile bekle → süre.
+3. `python3 sure_hesapla.py cfg.json SÜRE` → `build_secim4.py` → push.
+4. Aynı flow: `creative_attach_reference_file` (raw mp4) → `creative_add_flow_node` (composition, `eleven_composition`, connect_from [video, tts]) → `creative_run_flow_nodes` → ~60 sn → `content_url`.
+5. `vidiq_video_upload url=content_url`. Açıklamaya "Ses: ElevenLabs" yaz. Sandbox ElevenLabs/googleapis'e erişemez; sesi yerelde birleştirme.
+
+## 4. Canva kapağı — HER YouTube videosuna (Hasan özellikle istedi)
+1. `Canva create-design` format "YouTube Thumbnail". Brief: büyük beyaz ekstra kalın Türkçe yazı + siyah kontur (2-4 kelime). Türe göre:
+   - AMA'SI VAR: 2×2 ızgara, 1-4 numaralı seçenek görselleri + kırmızı "AMA!" rozeti + sarı soru satırı
+   - İkilem: kırmızı/mavi A · VS · B
+   - Gerilim: karanlık sinematik sahne + kırmızı parlayan yazı
+   Gerçek yüz ve logo yok. Briefe "Turkish text exactly as written, readable at small size" ekle. Birden fazla kapağı paralel başlat.
+2. `get-create-design-async-job`: önce 15 sn, sonra 10'ar sn bekleyerek sorgula.
+3. `read-design` fields `["design_content","thumbnails"]` ile kontrol et; yazı hatalıysa bir kez yeniden üret.
+4. `export-design` `{"type":"jpg","quality":90,"width":1280,"height":720}`.
+5. `vidiq_upload_image image=<export url>` → imageId → draft'ta YouTube hedefine `thumbnailImageId` (ücretsiz). Önceden yüklenmiş videoya kapak: `vidiq_update_video_thumbnail` (5 kredi).
+Instagram kapağı API ile ayarlanamıyor. Haftada 1, kapağı olmayan en iyi eski videoya kapak ekle (sıra: Gi6WYYxH0FE, Z5hX1R2zhvk, d_jJH22d9rg, kar tatili, telefon ikilemi).
+
+## 5. Yükleme
+`vidiq_video_upload url` → `vidiq_social_post_draft_create` (YouTube: title ≤60 + #shorts, privacyStatus public, publishAt, categoryId 24, tags, thumbnailImageId; Instagram: kendi metni + publishAt) → `vidiq_social_post_publish`. draft_update YouTube publishAt'i silebilir; yayınlamadan önce scheduledFor'u kontrol et. Yedek yol: Windsor `upload_video`.
+
+Açıklama: soru + seçenekler (AMA'larıyla) + "👇 Yorumlara sadece numaranı yaz" + "💡 kısa gerçek bilgi" + "Abone ol, her gün yeni seçim 🔔" + en son uzun videonun linki + 3-5 hashtag (#sensec; AMA'SI VAR'da #amasıvar #hangisiniseçerdin). Son uzun video: https://www.youtube.com/watch?v=bBFC5C8DpqI (yenisi çıkınca onu kullan). Uzun videoda abone çağrısı 30. saniyede ve sonda; açıklamada bölümler (0:00 …).
+
+## 6. Windsor (günde ≤15 yazma işlemi; force_refresh kullanma)
+- **Yorum:** `get_data youtube` `["comment_id","comment_video_id","comment_author","comment_text","comment_published_at","comment_reply_count"]` last_3dT. reply_count 0 olanlara `execute_action reply_to_comment {comment_id,text}` (account 131313). Instagram: `["comment_id","comment_text","comment_username","comment_timestamp","media_id"]`; `{comment_id,message}`. Cevaplar kısa, samimi, her biri farklı, sonunda karşı soru olsun. Hakaret ve spam'e cevap yok. Oyları say; sonraki açıklamada "Dünkü videoda en çok X seçildi" yaz.
+- **Analiz:** `get_data youtube` `["video","video_title","views","engaged_views","average_view_percentage","subscribers_gained","estimated_minutes_watched"]` last_7dT. Format ortalamalarına bak; iyi gidene ağırlık ver; yeni format en az 3 deneme alsın; 3 kez üst üste ortalamanın yarısının altında kalanı bırak.
+- **Gizleme:** 7 günden eski + 15'ten az izlenen herkese açık videolar → `update_video_details privacy_status private`, raporda listele. Gizlenenleri tekrar açma; 2018-2021 videolarına dokunma.
+- **Başlık iyileştirme:** az izlenip tutma oranı >%45 olanlarda, haftada ≤2.
+- **Playlist:** "Hangisini Seçerdin", "Ama'sı Var", "Telefon İpuçları" listeleri varsa `add_video_to_playlist`.
+
+## 7. Rapor (SendUserMessage, en fazla 3 satır)
+1) Yayınlanan/planlanan videolar (link, saat, hesap, sesli olan) + kaç yoruma cevap verildi. 2) İzlenme kararı (tek cümle) + gizlenenler. 3) Abone sayısı, vidIQ kredisi, ElevenLabs hakkı; hata varsa nedeni. Ayrıca kısa bir PushNotification gönder.
+
+## Referans: izlenme ve rakip notları (1 Aralık)
+- En iyiler: Kar tatili ikilemi 1.382 · Gerilim İkilemi #1 1.360 · Telefon ikilemi 1.111 · Kış özel 960 · Kara Cuma 895 (tutma %74). Son Vagon 138-344. Uzun 100 Zor Seçim 132. 47 abone, haftada ~450 dk.
+- Rakipte milyonluk format: tek senaryo + 3-4 numaralı seçenek + "numaranı yaz", seslendirmeli ve esprili anlatım. Uzun: "En Zor 25 Yemek Testi" 150 bin. Kopyalama yok.
+- AMA'SI VAR denemeleri: Bedava Ev (sessiz), Benzin Bitti (gerilim, sessiz), Bedava Yemek (sesli, 2 Ara).
