@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_3_ulasim.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "ÖMÜR BOYU<br>BEDAVA ULAŞIM",
+ "hook_alt": "Ama her birinin bir AMA'sı var 😏",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "🚇",
+   "METROBÜS",
+   "her sefer bedava",
+   "AMA hep ayakta, kapı dibinde"
+  ],
+  [
+   "⛴️",
+   "VAPUR",
+   "manzara, çay, simit",
+   "AMA martılar simidini kapıyor"
+  ],
+  [
+   "🚕",
+   "TAKSİ",
+   "kapıdan kapıya",
+   "AMA şoför hep \"kestirmeden\" gidiyor"
+  ],
+  [
+   "🚐",
+   "DOLMUŞ",
+   "her köşede iner",
+   "AMA herkesin parasını sen uzatıyorsun"
+  ]
+ ],
+ "bilgi": "İstanbul'da ilk düzenli vapur seferlerini 1851'de kurulan Şirket-i Hayriye başlattı.",
+ "metin": {
+  "hk": "Ömür boyu bedava ulaşım! Ama her birinin bir aması var.",
+  "in": [
+   "Bir: metrobüs...",
+   "İki: vapur...",
+   "Üç: taksi...",
+   "Dört: dolmuş..."
+  ],
+  "am": [
+   "ama hep ayakta, kapı dibinde.",
+   "ama martılar simidini kapıyor.",
+   "ama şoför hep kestirmeden gidiyor.",
+   "ama herkesin parasını sen uzatıyorsun!"
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.21,
+  "in": [
+   1.47,
+   1.26,
+   1.2,
+   1.4
+  ],
+  "am": [
+   2.38,
+   2.45,
+   2.73,
+   3.01
+  ],
+  "gr": 4.24
+ }
+}

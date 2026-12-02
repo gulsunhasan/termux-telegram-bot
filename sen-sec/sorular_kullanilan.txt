@@ -143,3 +143,19 @@ GEÇMİŞİNE 1 MESAJ GÖNDER (10 kelime) | GELECEĞİNDEN 1 MESAJ AL (10 kelime
 ## s4_otoban.json -> amasi_var_2_otoban.mp4 (1 Aralık 20:00, Video 1, AMA'SI VAR gerilim, sessiz)
 AMA'SI VAR: GECE 03:00 BENZİN BİTTİ, HANGİ IŞIĞA YÜRÜRSÜN? | benzinlik (kasada kimse yok, radyo çalıyor) / köy evi (kapıda adının yazdığı not) / park eden tır (ışık 3 kısa 3 uzun) / ormanda fener (araban yok)
 ## uzun_yemek_021.json -> uzun_80_yemek.mp4 (2 Aralık 21:00, uzun video, 80 yemek ikilemi; tam liste json içinde)
+## g_021.json -> gerilim_ikilem_021.mp4 (2 Aralık 20:00, Video 1)
+ASANSÖR -3. KATTA DURDU | MERDİVEN BİTMİYOR
+TELEFONUNDA YENİ FOTOĞRAF | SESLİ MESAJ kendi sesin
+GECE OTOBÜSÜ BOŞ | SON TREN DOLU
+KÖY YOLUNDA FAR IŞIĞI | TARLADA KORKULUK
+KİLER KAPISI ARALIK | ÇATI KATI adımlar
+KOMŞU: DÜN GECE NİYE AĞLADIN | KEDİN KAPIYA HIRLIYOR
+## s4_ulasim.json -> amasi_var_3_ulasim.mp4 (2 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: ÖMÜR BOYU BEDAVA ULAŞIM | metrobüs (ayakta) / vapur (martı simit) / taksi (kestirme) / dolmuş (para uzatma)
+## h_031.json -> hangisi_5_aralik.mp4 (3 Aralık 13:00, Video 3)
+SICACIK DUŞ 3 dk | +15 DK YATAK soğuk duş
+SOBA BAŞINDA KESTANE | KANEPEDE DİZİ MARATONU
+KIŞ TATİLİ ULUDAĞ | KIŞ TATİLİ EVDE
+İŞKEMBE ÇORBASI | MERCİMEK ÇORBASI
+KAR YAĞSIN OKULLAR TATİL | GÜNEŞLİ KIŞ
+MAAŞ GÜNÜ YENİ MONT | MAAŞ GÜNÜ TERMAL KAÇAMAK
