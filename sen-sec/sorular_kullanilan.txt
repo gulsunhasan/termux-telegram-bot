@@ -142,3 +142,4 @@ KAPADOKYA'DA BALON TURU (gün doğumunda) | KARADENİZ'DE YAYLA EVİ (1 hafta, s
 GEÇMİŞİNE 1 MESAJ GÖNDER (10 kelime) | GELECEĞİNDEN 1 MESAJ AL (10 kelime)
 ## s4_otoban.json -> amasi_var_2_otoban.mp4 (1 Aralık 20:00, Video 1, AMA'SI VAR gerilim, sessiz)
 AMA'SI VAR: GECE 03:00 BENZİN BİTTİ, HANGİ IŞIĞA YÜRÜRSÜN? | benzinlik (kasada kimse yok, radyo çalıyor) / köy evi (kapıda adının yazdığı not) / park eden tır (ışık 3 kısa 3 uzun) / ormanda fener (araban yok)
+## uzun_yemek_021.json -> uzun_80_yemek.mp4 (2 Aralık 21:00, uzun video, 80 yemek ikilemi; tam liste json içinde)
