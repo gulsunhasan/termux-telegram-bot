@@ -159,3 +159,14 @@ KIŞ TATİLİ ULUDAĞ | KIŞ TATİLİ EVDE
 İŞKEMBE ÇORBASI | MERCİMEK ÇORBASI
 KAR YAĞSIN OKULLAR TATİL | GÜNEŞLİ KIŞ
 MAAŞ GÜNÜ YENİ MONT | MAAŞ GÜNÜ TERMAL KAÇAMAK
+## s4_kar.json -> amasi_var_4_kar.mp4 (3 Aralık 20:00, Video 1, AMA'SI VAR gerilim, sesli Celil)
+AMA'SI VAR: KARLI GECE MAHSUR KALDIN | dağ kulübesi (sofra kurulmuş) / bozuk otobüs (biri horluyor) / kervansaray (çan sesi) / kendi araban (camda "AÇ")
+## h_041.json -> hangisi_6_aralik.mp4 (3 Aralık 20:20, Video 2)
+SİMİT + ÇAY | SICAK BÖREK
+KAR TOPU SAVAŞI | KARDAN ADAM
+SAHLEP | BOZA
+YILBAŞI EVDE TOMBALA | YILBAŞI MEYDANDA
+KIŞIN KARADENİZ | KIŞIN ANTALYA
+1 AY DOĞALGAZ FATURASI YOK | 1 AY İNTERNET FATURASI YOK
+## s4_guc.json -> amasi_var_5_guc.mp4 (4 Aralık 13:00, Video 3, AMA'SI VAR, sessiz)
+AMA'SI VAR: 1 HAFTALIK SÜPER GÜÇ | zaman durdur (hapşırık) / akıl okuma (kapatma yok) / ışınlanma (5 dk geç) / görünmezlik (kıyafetler görünür)

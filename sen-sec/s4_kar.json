@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_4_kar.mp4",
+ "tema": "gerilim",
+ "muzik": 0.35,
+ "hook": "KARLI GECE ❄️<br>MAHSUR KALDIN",
+ "hook_alt": "Hepsinin bir AMA'sı var 😨",
+ "soru": "Geceyi nerede geçirirsin?",
+ "secenekler": [
+  [
+   "🛖",
+   "DAĞ KULÜBESİ",
+   "sobası yanıyor, sıcacık",
+   "AMA masada sana kurulmuş bir sofra var"
+  ],
+  [
+   "🚌",
+   "BOZUK OTOBÜS",
+   "koltuklar yumuşak, rüzgar yok",
+   "AMA arkada biri horluyor… otobüs boştu"
+  ],
+  [
+   "🏰",
+   "KERVANSARAY",
+   "kalın taş duvarlar",
+   "AMA gece yarısı çan sesleri geliyor"
+  ],
+  [
+   "🚗",
+   "KENDİ ARABAN",
+   "kapılar kilitli, güvendesin",
+   "AMA camda dışarıdan yazılmış: \"AÇ\""
+  ]
+ ],
+ "bilgi": "Kar, içindeki hava sayesinde iyi bir yalıtkandır; kardan yapılan barınaklar içini sıcak tutar.",
+ "metin": {
+  "hk": "Karlı gecede mahsur kaldın. Dört sığınak var, hepsinin bir aması var.",
+  "in": [
+   "Bir: dağ kulübesi...",
+   "İki: bozuk otobüs...",
+   "Üç: kervansaray...",
+   "Dört: kendi araban..."
+  ],
+  "am": [
+   "ama sana sofra kurulmuş.",
+   "ama arkada biri horluyor.",
+   "ama gece çan sesi geliyor.",
+   "ama camda yazıyor: aç!"
+  ],
+  "gr": "Hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 5.12,
+  "in": [
+   2.04,
+   2.08,
+   2.04,
+   1.96
+  ],
+  "am": [
+   1.8,
+   2.0,
+   2.08,
+   2.32
+  ],
+  "gr": 3.48
+ }
+}
