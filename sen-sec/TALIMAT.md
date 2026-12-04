@@ -100,11 +100,11 @@ Program:
   6) Haftada 1: 1 saatlik mega derleme (önceki sahnelerin seg/ dosyalarını birleştir veya 180 sahne render et).
   Melodiler SADECE melodiler.py'deki telifsiz olanlar (twinkle, mary, oldmac, row, frere, brahms). Wheels on the Bus vb. 1929 sonrası şarkı KULLANMA.
   Başlık İngilizce önce + "| Pıtırcık": örn "Surprise Eggs! 🥚 Learn Colors with Animals | 15 Min | Pıtırcık". Açıklama İngilizce + Türkçe tek satır.
-- HAZIR BEKLEYEN: kids/out/pitircik_ninni_1saat.mp4 (1 saat ninni, henüz yüklenmedi). Yüklenmediyse ilk günlük çalışmada o günün uzun videosu olarak yükle (başlık "Lullaby for Babies to Go to Sleep 🌙 1 Hour Music Box | Brahms & Twinkle Twinkle | Pıtırcık"), sonra bu satırı sil.
+- 5 Aralık: Sürpriz Balonlar ve 1 saat Ninni vidIQ'dan yüklendi (tekrar yükleme).
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
-Yükleme: önce Windsor `upload_video` (account 154531, made_for_kids true, public, category_id "1", publish_at). Windsor günlük kapasitesi doluysa: kanalın varsayılan kitlesi "çocuklara özel" olarak ayarlandıysa vidIQ draft (platformAccountId UCn5D01SPl8XjM2ut4ah9g3w, privacyStatus public, categoryId 1, thumbnailImageId) — ayarlandığı Hasan tarafından teyit edilmedikçe vidIQ'dan YÜKLEME, ertesi güne bırak.
+Yükleme: önce Windsor `upload_video` (account 154531, made_for_kids true, public, category_id "1", publish_at). Windsor günlük kapasitesi doluysa vidIQ draft (5 Aralık: Hasan kanalın varsayılan kitlesini "çocuklara özel" yaptığını teyit etti, vidIQ'dan yükleme SERBEST) (platformAccountId UCn5D01SPl8XjM2ut4ah9g3w, privacyStatus public, categoryId 1, thumbnailImageId). Shorts'lar ve uzunlar vidIQ'dan yüklenebilir (Windsor kotasını yorum/analize sakla).
 Kapak: Canva (kota varsa) yoksa Playwright ile (kids/pit.js karakteri): renkli, Pıtırcık + hayvanlar, tek kelime İngilizce ("SURPRISE!", "WOW!"). Uzunlarda kapak şart.
 Oynatma listeleri: "Surprise Balloons", "Pıtırcık Shorts" — yoksa Hasan'a açmasını söyle, varsa add_video_to_playlist.
 Raporda Pıtırcık için tek satır ekle (yüklenen + abone + izlenme saati).
