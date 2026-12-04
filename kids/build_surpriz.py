@@ -29,6 +29,14 @@ def pit(s=1):
 <div style="position:absolute;left:{226*s}px;top:{168*s}px;width:{46*s}px;height:{26*s}px;border-radius:50%;background:#ffb3b3"></div></div></div>"""
 def confetti(t0,n=40):
     return "".join(f'<i style="position:absolute;left:{W/2}px;top:{H/2}px;width:{random.randint(10,22)}px;height:{random.randint(10,22)}px;background:{random.choice(COL)};border-radius:{random.choice(["50%","3px"])};--x:{random.randint(-620,620)}px;--y:{random.randint(-400,380)}px;animation:conf 1.8s cubic-bezier(.1,.7,.3,1) {t0}s both"></i>' for _ in range(n))
+def scenery(sky1,sky2,hill1,hill2,night=False):
+    """Zengin arka plan: gökyüzü, güneş, kayan bulutlar, iki kat tepe, ağaçlar, çiçekler."""
+    r=random.Random(len(sky1)+len(hill1))
+    sun='' if night else f'<div style="position:absolute;right:{W*.08}px;top:{H*.07}px;width:{H*.17}px;height:{H*.17}px;border-radius:50%;background:radial-gradient(circle,#fff7b0,#ffd54f);box-shadow:0 0 60px 20px #ffe08299;animation:tw 4s ease-in-out infinite"></div>'
+    cl=''.join(f'<div style="position:absolute;top:{H*r.uniform(.05,.3)}px;left:0;width:{(w:=r.randint(160,280))}px;height:{w*.38}px;border-radius:999px;background:#fff;opacity:.92;box-shadow:{w*.25}px {-w*.12}px 0 {-w*.05}px #fff,{-w*.2}px {-w*.06}px 0 {-w*.09}px #fff;animation:cloudx {r.randint(30,55)}s linear {-r.uniform(0,40):.1f}s infinite"></div>' for _ in range(4))
+    trees=''.join(f'<div style="position:absolute;left:{x}px;bottom:{H*.2}px"><div style="width:{(t:=r.randint(60,100))}px;height:{t}px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8bdc6b,#3fa34d);"></div><div style="margin:-6px auto 0;width:14px;height:{t*.45}px;background:#8d5a3b;border-radius:4px"></div></div>' for x in [r.randint(10,int(W*.15)),r.randint(int(W*.8),W-90)])
+    fl=''.join(f'<div style="position:absolute;left:{r.randint(0,W-30)}px;bottom:{r.randint(8,int(H*.12))}px;font-size:{r.randint(26,40)}px;animation:sway {r.uniform(2,4):.1f}s ease-in-out infinite">{r.choice("🌼🌸🌷🍄")}</div>' for _ in range(9))
+    return f'background:linear-gradient({sky1},{sky2})">{sun}{cl}<div style="position:absolute;left:-10%;right:-10%;bottom:0;height:{H*.32}px;background:{hill1};border-radius:50% 50% 0 0/100% 100% 0 0"></div>{trees}<div style="position:absolute;left:-20%;right:-20%;bottom:-{H*.04}px;height:{H*.2}px;background:{hill2};border-radius:50% 50% 0 0/100% 100% 0 0"></div>{fl}'
 def bg(c1,c2): return f"background:radial-gradient(circle at 50% 55%,{c1},{c2})"
 def scene_balon(items):  # 4 balon, her 5 sn: şişer, sallanır, patlar, hayvan zıplar
     h=""
@@ -36,7 +44,7 @@ def scene_balon(items):  # 4 balon, her 5 sn: şişer, sallanır, patlar, hayvan
         t=k*5; c=random.choice(COL)
         h+=f"""<div style="position:absolute;left:{W/2-150}px;top:{H/2-250}px;width:300px;height:370px;border-radius:50% 50% 47% 47%;background:radial-gradient(circle at 35% 30%,#fffa,{c} 42%);transform-origin:50% 100%;animation:inflate 1.6s cubic-bezier(.3,1.5,.5,1) {t}s both, wob .5s ease-in-out {t+1.6}s 3, burst .25s ease-in {t+3.0}s forwards"><b style="position:absolute;width:100%;text-align:center;top:110px;font:150px A;color:#fff8">?</b></div>
 <div style="position:absolute;left:{W/2-160}px;top:{H/2-190}px;font-size:300px;line-height:1;animation:popin .6s cubic-bezier(.3,1.7,.5,1) {t+3.1}s both, bounce .5s ease-in-out {t+3.7}s 2, out .3s ease-in {t+4.75}s forwards">{e}</div>{confetti(t+3.05)}"""
-    return bg("#fffbe6","#ffd6a5")+'"><div class="ground"></div>'+h
+    return scenery("#7fd3ff","#d8f3ff","#7ccf6a","#5cb85c")+h
 def scene_kutu(items):
     h=""
     for k,e in enumerate(items[:int(SEG//5)]):
@@ -45,7 +53,7 @@ def scene_kutu(items):
 <div style="position:absolute;inset:0;background:{c};border-radius:16px"></div><div style="position:absolute;left:145px;top:0;width:50px;height:100%;background:{c2}"></div>
 <div style="position:absolute;left:-20px;top:-70px;width:380px;height:80px;background:{c};border-radius:14px;animation:lid .5s cubic-bezier(.3,1.6,.5,1) {t+2.6}s both"><div style="position:absolute;left:165px;width:50px;height:100%;background:{c2}"></div></div></div>
 <div style="position:absolute;left:{W/2-140}px;top:{H/2-210}px;font-size:260px;line-height:1;animation:jump .8s cubic-bezier(.3,1.7,.5,1) {t+2.8}s both, bounce .5s ease-in-out {t+3.6}s 2, out .3s {t+4.7}s forwards">{e}</div>{confetti(t+2.8,30)}"""
-    return bg("#e8f8ff","#a5d8ff")+'"><div class="ground" style="background:#8fd18f"></div>'+h
+    return scenery("#ffb6d9","#ffe8f3","#9be08a","#6cc36a")+h
 CNAME={"#ef3b36":"RED","#ffcc00":"YELLOW","#2f80ed":"BLUE","#27ae60":"GREEN","#ff8a00":"ORANGE","#8e44ad":"PURPLE","#ff6fa9":"PINK","#00bcd4":"CYAN"}
 def scene_yumurta(items):
     h=""
@@ -55,7 +63,7 @@ def scene_yumurta(items):
         h+=f"""<div style="position:absolute;left:{W/2-130}px;top:{H/2-200}px;width:260px;height:340px;animation:popin .5s cubic-bezier(.3,1.6,.5,1) {t}s both, shake .1s linear {t+1.2}s 12">{half("alt",0)}{half("ust",0)}</div>
 <div style="position:absolute;left:{W/2-140}px;top:{H/2-230}px;font-size:250px;line-height:1;animation:jump .7s cubic-bezier(.3,1.7,.5,1) {t+2.7}s both, bounce .5s ease-in-out {t+3.4}s 2, out .3s {t+4.7}s forwards">{e}</div>
 <div style="position:absolute;width:100%;top:{H/2+150}px;text-align:center;font:110px A;color:{c};-webkit-text-stroke:8px #fff;paint-order:stroke fill;animation:popin .4s cubic-bezier(.3,1.6,.5,1) {t+3.0}s both, out .3s {t+4.7}s forwards">{nm}</div>{confetti(t+2.65,30)}"""
-    return bg("#fff0f6","#ffc6e0")+'"><div class="ground" style="background:#f8a5c2"></div>'+h
+    return scenery("#a0e4ff","#fff4d6","#b5e48c","#76c893")+h
 def scene_dans(_):
     lights="".join(f'<div style="position:absolute;left:{x}px;top:-100px;width:200px;height:900px;background:linear-gradient({c}66,transparent);transform-origin:50% 0;animation:sweep {1.6+i*.3}s ease-in-out {i*.2}s infinite alternate"></div>' for i,(x,c) in enumerate(zip(range(80,1280,240),COL)))
     notes="".join(f'<div style="position:absolute;left:{random.randint(60,1180)}px;top:{H}px;font-size:{random.randint(50,90)}px;animation:rise {random.uniform(4,7):.1f}s linear {random.uniform(0,18):.1f}s both">{random.choice("🎵🎶⭐💖")}</div>' for _ in range(22))
@@ -71,7 +79,7 @@ CSS=f"""@font-face{{font-family:A;src:url({FONT})}}*{{margin:0;box-sizing:border
 @keyframes conf{{0%{{transform:translate(0,0) rotate(0);opacity:0}}3%{{opacity:1}}100%{{transform:translate(var(--x),var(--y)) rotate(720deg);opacity:0}}}}
 @keyframes shake{{0%,100%{{rotate:0}}25%{{rotate:-5deg}}75%{{rotate:5deg}}}}@keyframes lid{{to{{transform:translate(160px,-160px) rotate(35deg)}}}}
 @keyframes jump{{from{{transform:translateY(250px) scale(.2);opacity:0}}to{{transform:none;opacity:1}}}}
-@keyframes eggtop{{to{{transform:translate(-40px,-170px) rotate(-30deg)}}}}@keyframes eggbot{{to{{transform:translateY(40px)}}}}@keyframes sweep{{from{{rotate:-25deg}}to{{rotate:25deg}}}}@keyframes rise{{from{{transform:translateY(0)}}to{{transform:translateY(-{H+260}px)}}}}
+@keyframes eggtop{{to{{transform:translate(-40px,-170px) rotate(-30deg)}}}}@keyframes eggbot{{to{{transform:translateY(40px)}}}}@keyframes cloudx{{from{{transform:translateX(-320px)}}to{{transform:translateX({W+40}px)}}}}@keyframes tw{{0%,100%{{opacity:.85;transform:scale(.97)}}50%{{opacity:1;transform:scale(1.05)}}}}@keyframes sway{{0%,100%{{rotate:-8deg}}50%{{rotate:8deg}}}}@keyframes sweep{{from{{rotate:-25deg}}to{{rotate:25deg}}}}@keyframes rise{{from{{transform:translateY(0)}}to{{transform:translateY(-{H+260}px)}}}}
 @keyframes dance{{from{{transform:translateY(0) scale(1.05,.95)}}to{{transform:translateY(-50px) scale(.95,1.05)}}}}@keyframes sidestep{{0%,100%{{translate:-{min(220,W/2-170)}px 0}}50%{{translate:{min(220,W/2-170)}px 0}}}}"""
 def build_plan():
     a=ANIM[:]; g=GIFT[:]; random.shuffle(a); random.shuffle(g); plan=[]
