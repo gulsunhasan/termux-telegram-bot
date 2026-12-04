@@ -86,3 +86,15 @@ Açıklama: soru + seçenekler (AMA'larıyla) + "👇 Yorumlara sadece numaranı
 - En iyiler: Kar tatili ikilemi 1.382 · Gerilim İkilemi #1 1.360 · Telefon ikilemi 1.111 · Kış özel 960 · Kara Cuma 895 (tutma %74). Son Vagon 138-344. Uzun 100 Zor Seçim 132. 47 abone, haftada ~450 dk.
 - Rakipte milyonluk format: tek senaryo + 3-4 numaralı seçenek + "numaranı yaz", seslendirmeli ve esprili anlatım. Uzun: "En Zor 25 Yemek Testi" 150 bin. Kopyalama yok.
 - AMA'SI VAR denemeleri: Bedava Ev (sessiz), Benzin Bitti (gerilim, sessiz), Bedava Yemek (sesli, 2 Ara).
+
+# Pıtırcık TV ⭐ — çocuk kanalı (4 Aralık, Hasan onayladı)
+Kanal: UCn5D01SPl8XjM2ut4ah9g3w (@pitirciktv-t6k), vidIQ ve Windsor hesap "154531" (gulsunhasan89). Hedef: para kazanma (1.000 abone + 4.000 saat). Dil yok: konuşma/yazı yok, müzik + görüntü; başlık ve açıklama İngilizce + Türkçe, yabancılara açık. Her video ÇOCUKLARA ÖZEL (made_for_kids true).
+Program:
+- Her gün 3 Shorts (30 sn, dikey): `python3 build_surpriz.py 3 --dikey --seed <tarihten sayı> --tur balon,kutu,balon --out kids_short_<tarih>_N.mp4` (tür sırasını değiştir: balon/kutu/dans/baloncuk). Saatler (İstanbul): 08:30, 16:00, 19:00. Başlık örn. "Pop the Surprise Balloon! 🎈 Which Animal? #shorts #kids".
+- Haftada 2 uzun (Salı + Cuma 10:00), 15-20 dk: `python3 build_surpriz.py 45 --seed <yeni> --out ...` (45×20 sn). Her seferinde ANIM/GIFT listelerine yeni tema ekle (arabalar 🚗, deniz 🐠, meyveler, uzay 🚀, dinozor 🦕…), aynı videoyu tekrar yükleme.
+- Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
+Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
+Yükleme: önce Windsor `upload_video` (account 154531, made_for_kids true, public, category_id "1", publish_at). Windsor günlük kapasitesi doluysa: kanalın varsayılan kitlesi "çocuklara özel" olarak ayarlandıysa vidIQ draft (platformAccountId UCn5D01SPl8XjM2ut4ah9g3w, privacyStatus public, categoryId 1, thumbnailImageId) — ayarlandığı Hasan tarafından teyit edilmedikçe vidIQ'dan YÜKLEME, ertesi güne bırak.
+Kapak: Canva (kota varsa) yoksa Playwright ile (kids/pit.js karakteri): renkli, Pıtırcık + hayvanlar, tek kelime İngilizce ("SURPRISE!", "WOW!"). Uzunlarda kapak şart.
+Oynatma listeleri: "Surprise Balloons", "Pıtırcık Shorts" — yoksa Hasan'a açmasını söyle, varsa add_video_to_playlist.
+Raporda Pıtırcık için tek satır ekle (yüklenen + abone + izlenme saati).
