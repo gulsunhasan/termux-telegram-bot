@@ -91,7 +91,16 @@ Açıklama: soru + seçenekler (AMA'larıyla) + "👇 Yorumlara sadece numaranı
 Kanal: UCn5D01SPl8XjM2ut4ah9g3w (@pitirciktv-t6k), vidIQ ve Windsor hesap "154531" (gulsunhasan89). Hedef: para kazanma (1.000 abone + 4.000 saat). Dil yok: konuşma/yazı yok, müzik + görüntü; başlık ve açıklama İngilizce + Türkçe, yabancılara açık. Her video ÇOCUKLARA ÖZEL (made_for_kids true).
 Program:
 - Her gün 3 Shorts (30 sn, dikey): `python3 build_surpriz.py 3 --dikey --seed <tarihten sayı> --tur balon,kutu,balon --out kids_short_<tarih>_N.mp4` (tür sırasını değiştir: balon/kutu/dans/baloncuk). Saatler (İstanbul): 08:30, 16:00, 19:00. Başlık örn. "Pop the Surprise Balloon! 🎈 Which Animal? #shorts #kids".
-- HER GÜN 1 uzun video (10:00), 15-20 dk: `python3 build_surpriz.py 45 --seed <yeni> --out ...` (45×20 sn). Tekrarlayan içerik sayılmasın diye HER GÜN farklı tema (ANIM/GIFT listelerini temaya göre değiştir ve sahne arka plan renklerini değiştir): Pzt hayvanlar 🐶, Sal arabalar/taşıtlar 🚗🚂, Çar deniz 🐠🐙, Per meyve-sebze 🍓🥕, Cum uzay 🚀⭐, Cmt çiftlik 🐮🐔, Paz dinozor/masal 🦕🦄. Aynı seed ve aynı videoyu asla tekrar yükleme. Kullanılan seed+tema kids/kullanilan.txt dosyasına yazılsın.
+- HER GÜN 1 uzun video (10:00). Piyasa araştırması (5 Aralık): sürpriz yumurta+renk, oyuncak araba renk, tekerleme derlemeleri, sayma, 1 saat ninni en çok tutanlar. Dönüşüm (gün sırasıyla, tekrar yükleme yok, her seferinde yeni seed ve emoji listesi):
+  1) Surprise Eggs: Colors & Animals — `python3 build_surpriz.py 45 --seed S --tur yumurta --melodi twinkle,mary,oldmac --out ...` (ekranda İngilizce renk adı)
+  2) Toy Cars Color Surprise — aynı, ANIM listesini taşıtlarla değiştir (🚗🚌🚓🚒🚜🚂✈️🚁🚀⛵), `--tur yumurta,kutu`
+  3) Nursery Rhymes melodi derlemesi — `--tur balon,kutu,dans,baloncuk --melodi twinkle,oldmac,row,frere,mary`
+  4) Count 1-10 / Balloon Pop Party — `--tur balon,baloncuk,dans --melodi row,frere`
+  5) Lullaby 1 Hour Baby Sleep — `python3 build_ninni.py 60 --renk gece|mor|deniz --out ...` (haftada 1-2; döngüsü 60 sn, müzik 1 saat)
+  6) Haftada 1: 1 saatlik mega derleme (önceki sahnelerin seg/ dosyalarını birleştir veya 180 sahne render et).
+  Melodiler SADECE melodiler.py'deki telifsiz olanlar (twinkle, mary, oldmac, row, frere, brahms). Wheels on the Bus vb. 1929 sonrası şarkı KULLANMA.
+  Başlık İngilizce önce + "| Pıtırcık": örn "Surprise Eggs! 🥚 Learn Colors with Animals | 15 Min | Pıtırcık". Açıklama İngilizce + Türkçe tek satır.
+- Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
 Yükleme: önce Windsor `upload_video` (account 154531, made_for_kids true, public, category_id "1", publish_at). Windsor günlük kapasitesi doluysa: kanalın varsayılan kitlesi "çocuklara özel" olarak ayarlandıysa vidIQ draft (platformAccountId UCn5D01SPl8XjM2ut4ah9g3w, privacyStatus public, categoryId 1, thumbnailImageId) — ayarlandığı Hasan tarafından teyit edilmedikçe vidIQ'dan YÜKLEME, ertesi güne bırak.

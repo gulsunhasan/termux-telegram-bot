@@ -15,7 +15,7 @@ random.seed(SEED)
 ANIM=list("🐶🐱🐰🦁🐵🐼🐸🐧🐘🦒🐢🐙🦄🐝🦋🐠🐤🐮🐷🐻🦊🐨🐯🦓🐳🦀🐞🐌🦔🐹")
 GIFT=list("🍎🍌🍓🍉🍇🧁🍭🚗🚂🚀⚽🪁🎈🧸🎨🥁🍩🍒🚁⛵")
 COL=["#ef3b36","#ffcc00","#2f80ed","#27ae60","#ff8a00","#8e44ad","#ff6fa9","#00bcd4"]
-FONT="data:font/ttf;base64,"+base64.b64encode(open("Anton.ttf","rb").read()).decode()
+FONT="data:font/ttf;base64,"+base64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","sen-sec","fonts","Anton.ttf"),"rb").read()).decode()
 def pit(s=1):
     return f"""<div class="pit" style="position:relative;width:{300*s}px;height:{320*s}px">
 <div style="position:absolute;left:{135*s}px;top:0;width:{12*s}px;height:{55*s}px;background:#27ae60;border-radius:{6*s}px"></div>
@@ -46,6 +46,16 @@ def scene_kutu(items):
 <div style="position:absolute;left:-20px;top:-70px;width:380px;height:80px;background:{c};border-radius:14px;animation:lid .5s cubic-bezier(.3,1.6,.5,1) {t+2.6}s both"><div style="position:absolute;left:165px;width:50px;height:100%;background:{c2}"></div></div></div>
 <div style="position:absolute;left:{W/2-140}px;top:{H/2-210}px;font-size:260px;line-height:1;animation:jump .8s cubic-bezier(.3,1.7,.5,1) {t+2.8}s both, bounce .5s ease-in-out {t+3.6}s 2, out .3s {t+4.7}s forwards">{e}</div>{confetti(t+2.8,30)}"""
     return bg("#e8f8ff","#a5d8ff")+'"><div class="ground" style="background:#8fd18f"></div>'+h
+CNAME={"#ef3b36":"RED","#ffcc00":"YELLOW","#2f80ed":"BLUE","#27ae60":"GREEN","#ff8a00":"ORANGE","#8e44ad":"PURPLE","#ff6fa9":"PINK","#00bcd4":"CYAN"}
+def scene_yumurta(items):
+    h=""
+    for k,e in enumerate(items[:int(SEG//5)]):
+        t=k*5; c=random.choice(COL); nm=CNAME[c]
+        half=lambda side,rot: f'<div style="position:absolute;left:0;top:0;width:260px;height:340px;clip-path:{"polygon(0 0,100% 0,100% 45%,80% 55%,60% 45%,40% 55%,20% 45%,0 55%)" if side=="ust" else "polygon(0 55%,20% 45%,40% 55%,60% 45%,80% 55%,100% 45%,100% 100%,0 100%)"};border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 35% 28%,#fffc,{c} 45%);animation:{"eggtop" if side=="ust" else "eggbot"} .6s cubic-bezier(.3,1.4,.5,1) {t+2.6}s both, out .4s {t+4.6}s forwards"><div style="position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 70%,#fff3 0 12px,#fff0 12px 30px)"></div></div>'
+        h+=f"""<div style="position:absolute;left:{W/2-130}px;top:{H/2-200}px;width:260px;height:340px;animation:popin .5s cubic-bezier(.3,1.6,.5,1) {t}s both, shake .1s linear {t+1.2}s 12">{half("alt",0)}{half("ust",0)}</div>
+<div style="position:absolute;left:{W/2-140}px;top:{H/2-230}px;font-size:250px;line-height:1;animation:jump .7s cubic-bezier(.3,1.7,.5,1) {t+2.7}s both, bounce .5s ease-in-out {t+3.4}s 2, out .3s {t+4.7}s forwards">{e}</div>
+<div style="position:absolute;width:100%;top:{H/2+150}px;text-align:center;font:110px A;color:{c};-webkit-text-stroke:8px #fff;paint-order:stroke fill;animation:popin .4s cubic-bezier(.3,1.6,.5,1) {t+3.0}s both, out .3s {t+4.7}s forwards">{nm}</div>{confetti(t+2.65,30)}"""
+    return bg("#fff0f6","#ffc6e0")+'"><div class="ground" style="background:#f8a5c2"></div>'+h
 def scene_dans(_):
     lights="".join(f'<div style="position:absolute;left:{x}px;top:-100px;width:200px;height:900px;background:linear-gradient({c}66,transparent);transform-origin:50% 0;animation:sweep {1.6+i*.3}s ease-in-out {i*.2}s infinite alternate"></div>' for i,(x,c) in enumerate(zip(range(80,1280,240),COL)))
     notes="".join(f'<div style="position:absolute;left:{random.randint(60,1180)}px;top:{H}px;font-size:{random.randint(50,90)}px;animation:rise {random.uniform(4,7):.1f}s linear {random.uniform(0,18):.1f}s both">{random.choice("🎵🎶⭐💖")}</div>' for _ in range(22))
@@ -61,14 +71,14 @@ CSS=f"""@font-face{{font-family:A;src:url({FONT})}}*{{margin:0;box-sizing:border
 @keyframes conf{{0%{{transform:translate(0,0) rotate(0);opacity:0}}3%{{opacity:1}}100%{{transform:translate(var(--x),var(--y)) rotate(720deg);opacity:0}}}}
 @keyframes shake{{0%,100%{{rotate:0}}25%{{rotate:-5deg}}75%{{rotate:5deg}}}}@keyframes lid{{to{{transform:translate(160px,-160px) rotate(35deg)}}}}
 @keyframes jump{{from{{transform:translateY(250px) scale(.2);opacity:0}}to{{transform:none;opacity:1}}}}
-@keyframes sweep{{from{{rotate:-25deg}}to{{rotate:25deg}}}}@keyframes rise{{from{{transform:translateY(0)}}to{{transform:translateY(-{H+260}px)}}}}
+@keyframes eggtop{{to{{transform:translate(-40px,-170px) rotate(-30deg)}}}}@keyframes eggbot{{to{{transform:translateY(40px)}}}}@keyframes sweep{{from{{rotate:-25deg}}to{{rotate:25deg}}}}@keyframes rise{{from{{transform:translateY(0)}}to{{transform:translateY(-{H+260}px)}}}}
 @keyframes dance{{from{{transform:translateY(0) scale(1.05,.95)}}to{{transform:translateY(-50px) scale(.95,1.05)}}}}@keyframes sidestep{{0%,100%{{translate:-{min(220,W/2-170)}px 0}}50%{{translate:{min(220,W/2-170)}px 0}}}}"""
 def build_plan():
     a=ANIM[:]; g=GIFT[:]; random.shuffle(a); random.shuffle(g); plan=[]
     order=TUR.split(",") if TUR else ["balon","kutu","balon","dans","kutu","balon","baloncuk"]
     for i in range(int(ARGS[0]) if ARGS and ARGS[0].isdigit() else 45):
         t=order[i%len(order)]
-        if t=="balon":
+        if t in("balon","yumurta"):
             if len(a)<4: a=ANIM[:]; random.shuffle(a)
             it=[a.pop() for _ in range(4)]
         elif t=="kutu":
@@ -81,7 +91,7 @@ def render(job):
     i,t,it=job; out=f"seg/{'d' if DIKEY else ''}{SEED}_{i:02d}.mp4"
     if os.path.exists(out): return out
     random.seed(100+i)
-    body={"balon":scene_balon,"kutu":scene_kutu,"dans":scene_dans,"baloncuk":scene_baloncuk}[t](it)
+    body={"balon":scene_balon,"kutu":scene_kutu,"dans":scene_dans,"baloncuk":scene_baloncuk,"yumurta":scene_yumurta}[t](it)
     html=f'<html><head><style>{CSS}</style></head><body><div id="s" style="{body}</div></body></html>'
     from playwright.sync_api import sync_playwright
     d=f"fr{i}"; os.makedirs(d,exist_ok=True)
@@ -93,6 +103,7 @@ def render(job):
         b.close()
     subprocess.run(["ffmpeg","-loglevel","error","-y","-framerate",str(FPS),"-i",f"{d}/%04d.jpg","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p",out],check=True)
     subprocess.run(["rm","-rf",d]); print("seg",i,t,flush=True); return out
+MELODI=arg("--melodi")  # örn twinkle,mary,oldmac — verilirse sahne başına sırayla telifsiz melodi
 def music(plan):
     sr=44100; T=SEG*len(plan); a=np.zeros(int(T*sr)+sr)
     def tone(st,dur,f,amp,dec=6,harm=.3):
@@ -110,7 +121,13 @@ def music(plan):
     tunes=[[0,4,7,4,9,7,4,2,0,4,7,12,9,7,4,7],[7,9,7,4,0,2,4,7,9,12,9,7,4,2,0,2],[0,0,7,7,9,9,7,-1,5,5,4,4,2,2,0,-1],[12,11,9,7,9,7,4,2,4,7,9,7,4,2,0,0]]
     chords=[0,5,7,0,9,5,7,0]
     for si,(i,t,it) in enumerate(plan):
-        s0=si*SEG; bpm={"dans":128,"baloncuk":96}.get(t,112); beat=60/bpm/2; mel=tunes[si%4]; key=[0,2,-3,5][si//7%4]
+        s0=si*SEG
+        if MELODI:
+            import melodiler; melodiler.render(a,sr,MELODI.split(',')[si%len(MELODI.split(','))],s0,s0+SEG,bpm=104,key=[0,2,-3,5][si//7%4])
+        if t=="yumurta":
+            for q in range(int(SEG//5)): boing(s0+q*5+1.2); pop(s0+q*5+2.6); tada(s0+q*5+2.9)
+        if MELODI: continue
+        bpm={"dans":128,"baloncuk":96}.get(t,112); beat=60/bpm/2; mel=tunes[si%4]; key=[0,2,-3,5][si//7%4]
         k=0; s=s0
         while s<s0+SEG-.3:
             m=mel[k%16]
