@@ -170,3 +170,19 @@ KIŞIN KARADENİZ | KIŞIN ANTALYA
 1 AY DOĞALGAZ FATURASI YOK | 1 AY İNTERNET FATURASI YOK
 ## s4_guc.json -> amasi_var_5_guc.mp4 (4 Aralık 13:00, Video 3, AMA'SI VAR, sessiz)
 AMA'SI VAR: 1 HAFTALIK SÜPER GÜÇ | zaman durdur (hapşırık) / akıl okuma (kapatma yok) / ışınlanma (5 dk geç) / görünmezlik (kıyafetler görünür)
+## g_041.json -> gerilim_ikilem_041.mp4 (4 Aralık 20:00, Video 1)
+ARKA KOLTUKTA NEFES | DİKİZ AYNASINDA EL İZİ
+GECE 03:17 KAPI | TELEFON: KENDİ NUMARAN
+BODRUMDA IŞIK | TAVAN ARASI MÜZİK KUTUSU
+ORMANDA ÇADIR fısıltı | GÖL KULÜBESİ yansıma yok
+BEBEK TELSİZİ | AKILLI HOPARLÖR
+OTEL ODASI 413 | HASTANE KORİDORU
+## s4_komsu.json -> amasi_var_6_komsu.mp4 (4 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: YENİ EVE TAŞINDIN, KOMŞUNU SEÇ | teyze (her şeyi anlatıyor) / müzisyen (gece 2 bateri) / köpekli (06:00 havlama) / tamirci (3 saat sohbet)
+## h_051.json -> hangisi_7_haftasonu.mp4 (5 Aralık 13:00, Video 3)
+CUMARTESİ SERPME KAHVALTI | CUMARTESİ UZUN UYKU
+PAZAR PİKNİK | PAZAR SİNEMA
+AVM'DE GEZMEK | SAHİLDE YÜRÜYÜŞ
+KUMPİR | MİDYE DOLMA
+MAÇ STADYUMDA | MAÇ EVDE
+1 GÜN TELEFON YOK | 1 HAFTA TV YOK

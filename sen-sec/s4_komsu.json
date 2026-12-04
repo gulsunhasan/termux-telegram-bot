@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_6_komsu.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "YENİ EVE<br>TAŞINDIN 🏠",
+ "hook_alt": "Komşunu seç… ama her birinin bir AMA'sı var 😏",
+ "soru": "Hangi komşuyu seçerdin?",
+ "secenekler": [
+  [
+   "👵",
+   "TEYZE",
+   "her gün börek getiriyor",
+   "AMA her şeyi apartmana anlatıyor"
+  ],
+  [
+   "🥁",
+   "MÜZİSYEN",
+   "kibar, sessiz, yardımsever",
+   "AMA gece 2'de bateri çalışıyor"
+  ],
+  [
+   "🐕",
+   "KÖPEKLİ",
+   "köpeği çok tatlı",
+   "AMA köpek her sabah 6'da havlıyor"
+  ],
+  [
+   "🔧",
+   "TAMİRCİ",
+   "her arızayı bedava yapıyor",
+   "AMA her tamirde 3 saat sohbet"
+  ]
+ ],
+ "bilgi": "\"Ev alma, komşu al\" bir Türk atasözüdür.",
+ "metin": {
+  "hk": "Yeni eve taşındın! Ama her komşunun bir aması var.",
+  "in": [
+   "Bir: teyze...",
+   "İki: müzisyen...",
+   "Üç: köpekli...",
+   "Dört: tamirci..."
+  ],
+  "am": [
+   "ama her şeyi apartmana anlatıyor.",
+   "ama gece ikide bateri çalışıyor.",
+   "ama köpek sabah altıda havlıyor.",
+   "ama her tamirde üç saat sohbet!"
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 3.87,
+  "in": [
+   1.27,
+   1.48,
+   1.34,
+   1.48
+  ],
+  "am": [
+   2.68,
+   2.61,
+   2.61,
+   2.54
+  ],
+  "gr": 4.26
+ }
+}
