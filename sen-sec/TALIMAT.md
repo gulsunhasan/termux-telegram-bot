@@ -100,6 +100,7 @@ Program:
   6) Haftada 1: 1 saatlik mega derleme (önceki sahnelerin seg/ dosyalarını birleştir veya 180 sahne render et).
   Melodiler SADECE melodiler.py'deki telifsiz olanlar (twinkle, mary, oldmac, row, frere, brahms). Wheels on the Bus vb. 1929 sonrası şarkı KULLANMA.
   Başlık İngilizce önce + "| Pıtırcık": örn "Surprise Eggs! 🥚 Learn Colors with Animals | 15 Min | Pıtırcık". Açıklama İngilizce + Türkçe tek satır.
+- HAZIR BEKLEYEN: kids/out/pitircik_ninni_1saat.mp4 (1 saat ninni, henüz yüklenmedi). Yüklenmediyse ilk günlük çalışmada o günün uzun videosu olarak yükle (başlık "Lullaby for Babies to Go to Sleep 🌙 1 Hour Music Box | Brahms & Twinkle Twinkle | Pıtırcık"), sonra bu satırı sil.
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
