@@ -21,8 +21,8 @@ Hedef: 500 → 1.000 abone + YouTube Partner. 1 Şubat 2027'den sonra: 8.000 saa
 | 1 GERİLİM | bugün 20:00 | YouTube + @gece.kuryesi.tv |
 | 2 POPÜLER | bugün 20:20 | YouTube + @karaadafeneri |
 | 3 EKSTRA | ertesi gün 13:00 | sadece YouTube |
-| Uzun 1 | Pazar 21:00 | "Hangisini Seçerdin? 100 Zor Seçim 🤯 #N" (build_ikilem2 yatay, 100-130 tur) |
-| Uzun 2 | Çarşamba 21:00 | sırayla: a) "En Zor 50 Yemek Seçimi" → c) "Gerilim İkilemleri 50 Soru" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
+| Uzun 1 | Pazar 21:00 | Sezon özel: "Kış ve Yılbaşı Özel 60 Zor Seçim ❄️" (sonra en iyi giden Shorts temasının uzun hâli). build_ikilem2 yatay, 50-70 tur, 8-10 dk |
+| Uzun 2 | Çarşamba 21:00 | sırayla: c) "Gerilim İkilemleri 50 Soru" (önce bu) → a) "En Zor 50 Yemek Seçimi" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
 
 Haftalık dağılım:
 - Video 1: 3× Gerilim İkilemi (sessiz), 2× AMA'SI VAR gerilim, 1× Son Vagon #N (sesli; sıradaki #5; #4 seçimi A telsize cevap ver / B telsizi raylara at), 1× Gece Kuryesi Bölüm 5 (sesli, SADECE @gece.kuryesi.tv; o gün YouTube 20:00 yok; Emre, Serkan, Elif; 4. bölüm seçimi A depoya git / B paketi Elif'le aç).
@@ -41,6 +41,8 @@ Kredi kuralı: 21 Aralık'a kadar günlük vidIQ harcaması ≤ (toplam − 150)
 
 - **İkilem:** `python3 build_ikilem2.py cfg.json` → çıktıyı `out/`'a taşı. cfg: `{"out","tema":"gunluk|gerilim","ust","soru","rounds":[["A","A alt","B","B alt"],…]}`, uzun video için `"format":"yatay","baslik"`. Satır kırmak için `<br>`.
 - **AMA'SI VAR:** `python3 build_secim4.py cfg.json` → `out/` (sessiz 32 sn). cfg: `{"out","tema","hook":"2 kısa satır<br>…","hook_alt","soru","secenekler":[["emoji","AD ≤12 harf","artısı","AMA bedeli"]×4],"bilgi":"tek cümle DOĞRU bilgi"}`. Örnekler: s4_ev.json, s4_otoban.json, s4_yemek.json (sesli).
+- **Uzun video kuralı (4 Aralık, Hasan onayladı):** Uzun video = en çok izlenen Shorts temasının uzun hâli. 8-10 dk, 100+ tur değil. Her 10 turda bir bölüm kartı + "en çok seçilen" sonucu (yorum oylarından, yoksa yazma) + puan/ilerleme sayacı. Celil sesi sadece giriş, bölüm başlıkları ve kapanış için (≤600 karakter, kalan ≥800 kuralı geçerli).
+- **Shorts → uzun yönlendirme:** Her Shorts'un son 2 sn'sine "Devamı 50 soruluk videoda 👆" kartı ekle (yoksa build betiğine `"devami"` alanı ekleyerek). Açıklamada ilk satırlardan birinde uzun video linki; yorum sabitleme API ile yapılabiliyorsa linki sabitle.
 - **Kalite:** İlk kare en güçlü an olsun. Shorts 23-35 sn, her 2-4 sn görüntü değişsin. Render sonrası ffmpeg ile 3 kare çıkarıp bak; taşma veya üst üste binme varsa metni kısaltıp yeniden render et.
 - **Konular:** Türkiye'nin günlük hayatı, sezon ve gündem (kış, yılbaşı, karne, maaş günü…). Esprili ya da ürpertici olsun, kırıcı olmasın. Siyaset, gerçek kişi, marka, telif yok.
 - **Barındırma:** `git add -f sen-sec/out/X.mp4` + cfg + sorular dosyası. Commit: `-c user.name=gulsunhasan -c user.email=gulsunhasan@users.noreply.github.com`, sonra `git push origin HEAD:video-assets`. Link: `https://raw.githubusercontent.com/gulsunhasan/termux-telegram-bot/video-assets/sen-sec/out/X.mp4`. Boyut 100 MB altında (uzun videoda crf 26-28). Sonunda worktree'yi kaldır.
