@@ -34,8 +34,6 @@ with sync_playwright() as p:
     b.close()
 subprocess.run(["ffmpeg","-loglevel","error","-y","-framerate",str(FPS),"-i","frn/%04d.jpg","-c:v","libx264","-preset","veryfast","-crf","28","-g","240","-pix_fmt","yuv420p","loop.mp4"],check=True)
 subprocess.run(["rm","-rf","frn"])
-n=int(DK*60/L); open("loop.txt","w").write("file 'loop.mp4'\n"*n)
-subprocess.run(["ffmpeg","-loglevel","error","-y","-f","concat","-safe","0","-i","loop.txt","-c","copy","vloop.mp4"],check=True)
 sr=22050; T=DK*60; a=np.zeros(int(T*sr))
 seq=["brahms","twinkle","brahms","mary"]; parca=90.0; s=0; i=0
 while s<T:
@@ -43,5 +41,6 @@ while s<T:
 t=np.arange(len(a))/sr; a+=.03*np.sin(2*np.pi*65.4*t)*(0.6+.4*np.sin(2*np.pi*t/8))  # yumuşak alt ses
 a=a/np.max(np.abs(a))*.6; a*=np.clip(t/3,0,1)*np.clip((T-t)/5,0,1)
 with wave.open("n.wav","wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((a*32767).astype(np.int16).tobytes())
-subprocess.run(["ffmpeg","-loglevel","error","-y","-i","vloop.mp4","-i","n.wav","-c:v","copy","-c:a","aac","-b:a","64k","-ac","1","-shortest","-movflags","+faststart",OUT],check=True)
-subprocess.run(["rm","-f","loop.txt","vloop.mp4","n.wav"]); print("ok",OUT,os.path.getsize(OUT)//1e6,"MB")
+# döngüyü YENİDEN KODLA (kopyalayarak birleştirme YouTube işlemesinde hata verdi)
+subprocess.run(["ffmpeg","-loglevel","error","-y","-stream_loop",str(int(DK*60/L)-1),"-i","loop.mp4","-i","n.wav","-map","0:v","-map","1:a","-c:v","libx264","-preset","veryfast","-crf","30","-g","240","-r",str(FPS),"-pix_fmt","yuv420p","-c:a","aac","-b:a","96k","-ar","44100","-ac","2","-t",str(T),"-movflags","+faststart",OUT],check=True)
+subprocess.run(["rm","-f","loop.mp4","n.wav"]); print("ok",OUT,os.path.getsize(OUT)//1e6,"MB")

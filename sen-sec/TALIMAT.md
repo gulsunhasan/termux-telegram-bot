@@ -99,8 +99,8 @@ Program:
   5) Lullaby 1 Hour Baby Sleep — `python3 build_ninni.py 60 --renk gece|mor|deniz --out ...` (haftada 1-2; döngüsü 60 sn, müzik 1 saat)
   6) Haftada 1: 1 saatlik mega derleme (önceki sahnelerin seg/ dosyalarını birleştir veya 180 sahne render et).
   Melodiler SADECE melodiler.py'deki telifsiz olanlar (twinkle, mary, oldmac, row, frere, brahms). Wheels on the Bus vb. 1929 sonrası şarkı KULLANMA.
-  Başlık İngilizce önce + "| Pıtırcık": örn "Surprise Eggs! 🥚 Learn Colors with Animals | 15 Min | Pıtırcık". Açıklama İngilizce + Türkçe tek satır.
-- 5 Aralık: Sürpriz Balonlar ve 1 saat Ninni vidIQ'dan yüklendi (tekrar yükleme).
+  Başlık İKİ DİLLİ (çeviri alanı araçlarla ayarlanamıyor, Hasan elle ekleyemiyor): İngilizce + Türkçe + "| Pıtırcık", ≤100 karakter. Örn "Surprise Eggs 🥚 Sürpriz Yumurtalar | Learn Colors with Animals | Pıtırcık", "Lullaby for Babies 🌙 Bebekler İçin Ninni | 1 Hour | Pıtırcık". Açıklama: önce İngilizce paragraf, sonra Türkçe paragraf; etiketler iki dilli.
+- 5 Aralık: Sürpriz Balonlar yüklendi (92QqlDikqLY). İlk ninni (r4hRt66VOOM) YouTube'da işlenemedi; ninni videoları build_ninni.py ile YENİDEN KODLANARAK üretilir (-c copy birleştirme yok).
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
