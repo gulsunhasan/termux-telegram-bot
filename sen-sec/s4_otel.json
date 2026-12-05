@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_8_otel.mp4",
+ "tema": "gerilim",
+ "muzik": 0.35,
+ "hook": "ISSIZ OTEL 🏨<br>TEK GECE",
+ "hook_alt": "4 boş oda var… hepsinin bir AMA'sı var 😨",
+ "soru": "Hangi odada kalırsın?",
+ "secenekler": [
+  [
+   "🌊",
+   "ODA 101",
+   "deniz manzaralı",
+   "AMA dolaptan tıkırtı geliyor"
+  ],
+  [
+   "🕯️",
+   "ODA 207",
+   "şömineli, sıcacık",
+   "AMA aynada arkanda biri var"
+  ],
+  [
+   "🔑",
+   "ODA 313",
+   "otelin en büyük odası",
+   "AMA kapı dışarıdan kilitli"
+  ],
+  [
+   "🛗",
+   "ODA 404",
+   "tamamen bedava",
+   "AMA asansör oraya gitmiyor"
+  ]
+ ],
+ "bilgi": "Korku anında kalp atışı hızlanır ve göz bebekleri büyür.",
+ "metin": {
+  "hk": "Issız otelde tek gece! Dört oda boş, hepsinin bir aması var.",
+  "in": [
+   "Bir: deniz manzarası...",
+   "İki: şömineli oda...",
+   "Üç: en büyük oda...",
+   "Dört: bedava oda..."
+  ],
+  "am": [
+   "ama dolaptan tıkırtı.",
+   "ama aynada biri var.",
+   "ama kapı dışarıdan kilitli.",
+   "ama asansör oraya gitmiyor."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.87,
+  "in": [
+   2.08,
+   1.86,
+   1.78,
+   1.78
+  ],
+  "am": [
+   1.93,
+   1.86,
+   2.38,
+   2.38
+  ],
+  "gr": 4.49
+ }
+}
