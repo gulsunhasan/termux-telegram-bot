@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_7_kartatil.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "KAR YAĞDI<br>OKULLAR TATİL ❄️",
+ "hook_alt": "Bütün gün tek şey yapabilirsin… ama her birinin bir AMA'sı var 😏",
+ "soru": "Kar tatilinde hangisi?",
+ "secenekler": [
+  [
+   "⛄",
+   "KARDAN ADAM",
+   "dev gibi, havuç burunlu",
+   "AMA eldivenin yok"
+  ],
+  [
+   "🛷",
+   "KIZAK",
+   "bütün yokuş senin",
+   "AMA yokuşu hep sen çıkıyorsun"
+  ],
+  [
+   "🎮",
+   "OYUN",
+   "bütün gün konsol",
+   "AMA elektrikler kesik"
+  ],
+  [
+   "🛌",
+   "UYKU",
+   "öğlene kadar yatak",
+   "AMA annen 8'de perdeyi açıyor"
+  ]
+ ],
+ "bilgi": "Kar taneleri genellikle altı kollu kristallerdir.",
+ "metin": {
+  "hk": "Kar yağdı, okullar tatil! Ama her seçeneğin bir aması var.",
+  "in": [
+   "Bir: kardan adam...",
+   "İki: kızak...",
+   "Üç: bütün gün oyun...",
+   "Dört: öğlene kadar uyku..."
+  ],
+  "am": [
+   "ama eldivenin yok.",
+   "ama yokuşu hep sen çıkıyorsun.",
+   "ama elektrikler kesik!",
+   "ama annen sekizde perdeyi açıyor."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.61,
+  "in": [
+   1.74,
+   1.3,
+   1.89,
+   2.26
+  ],
+  "am": [
+   1.67,
+   2.55,
+   1.96,
+   2.77
+  ],
+  "gr": 4.4
+ }
+}

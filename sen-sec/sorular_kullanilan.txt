@@ -186,3 +186,19 @@ AVM'DE GEZMEK | SAHİLDE YÜRÜYÜŞ
 KUMPİR | MİDYE DOLMA
 MAÇ STADYUMDA | MAÇ EVDE
 1 GÜN TELEFON YOK | 1 HAFTA TV YOK
+## g_051.json -> gerilim_ikilem_051.mp4 (5 Aralık 20:00, Video 1)
+ASANSÖR EKSİ 4 | MERDİVENDE AYAK SESİ
+KARDA AYAK İZİ | CAMDA BUĞU YAZISI
+ESKİ FOTOĞRAF | AİLE VİDEOSU 1985
+TELEFONDA UYURKEN FOTOĞRAF | SESLİ NOT NEFES
+KÖY EVİ KUYU radyo | AHIR KAPISI sürgülü
+SON METRO anons | OTOPARK EKSİ 3 farlar
+## s4_kartatil.json -> amasi_var_7_kartatil.mp4 (5 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: KAR TATİLİ | kardan adam (eldiven yok) / kızak (yokuşu sen çıkıyorsun) / oyun (elektrik kesik) / uyku (annen 8'de perde)
+## h_061.json -> hangisi_8_kis.mp4 (6 Aralık 13:00, Video 3)
+SICAK ÇİKOLATA | TÜRK KAHVESİ
+YILBAŞI ÇORAP | YILBAŞI KİTAP
+1 GÜN KAYAK | 1 GÜN KAPLICA
+MANDALİNA | NAR
+KIŞIN ERKEN KALKMAK | KIŞIN GEÇ YATMAK
+YILBAŞI İKRAMİYESİ | 1 HAFTA EK İZİN
