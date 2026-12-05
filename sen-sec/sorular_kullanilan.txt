@@ -202,3 +202,16 @@ YILBAŞI ÇORAP | YILBAŞI KİTAP
 MANDALİNA | NAR
 KIŞIN ERKEN KALKMAK | KIŞIN GEÇ YATMAK
 YILBAŞI İKRAMİYESİ | 1 HAFTA EK İZİN
+## s4_otel.json -> amasi_var_8_otel.mp4 (6 Aralık 20:00, Video 1, AMA'SI VAR gerilim, sesli Celil)
+AMA'SI VAR: ISSIZ OTEL TEK GECE | oda 101 (dolaptan tıkırtı) / oda 207 (aynada biri) / oda 313 (kapı dışarıdan kilitli) / oda 404 (asansör gitmiyor)
+## h_071.json -> hangisi_9_pazartesi.mp4 (6 Aralık 20:20, Video 2)
+1 SAAT GEÇ BAŞLA | 1 SAAT ERKEN ÇIK
+İŞE METRO | İŞE ARABA
+SABAH KAHVALTISI geç kal | KAHVALTI YOK
+ALARM TEK SEFER | 5 KEZ ERTELE
+1 SAAT TOPLANTI | 100 E-POSTA
+4 GÜNLÜK HAFTA | 5 GÜNLÜK HAFTA
+## ipucu_071.json -> ipucu_android_pil.mp4 (7 Aralık 13:00, Video 3, telefon ipucu)
+Android pil: koyu tema / ekran zaman aşımı / pil tasarrufu / pil kullanımı
+## uzun_kis_061.json -> uzun_60_kis.mp4 (6 Aralık 21:00, Uzun 1, Kış ve Yılbaşı 60 Zor Seçim, build_uzun3.py)
+60 kış/yılbaşı sorusu, 6 bölüm (sofra, yılbaşı, kar-soğuk, tatil, evde kış, final) — ayrıntı uzun_kis_061.json
