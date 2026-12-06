@@ -20,7 +20,7 @@ Hedef: 500 → 1.000 abone + YouTube Partner. 1 Şubat 2027'den sonra: 8.000 saa
 |---|---|---|
 | 1 GERİLİM | bugün 20:00 | YouTube + @gece.kuryesi.tv |
 | 2 POPÜLER | bugün 20:20 | YouTube + @karaadafeneri |
-| 3 EKSTRA | ertesi gün 13:00 | sadece YouTube |
+| 3 EKSTRA | ertesi gün 13:00 | YouTube + @karaadafeneri |
 | Uzun 1 | Pazar 21:00 | Sezon özel: "Kış ve Yılbaşı Özel 60 Zor Seçim ❄️" (sonra en iyi giden Shorts temasının uzun hâli). build_ikilem2 yatay, 50-70 tur, 8-10 dk |
 | Uzun 2 | Çarşamba 21:00 | sırayla: c) "Gerilim İkilemleri 50 Soru" (önce bu) → a) "En Zor 50 Yemek Seçimi" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
 
@@ -29,7 +29,7 @@ Haftalık dağılım:
 - Video 2: 3× AMA'SI VAR günlük (sesli öncelikli), 3× "Hangisini Seçerdin? #N" sezon/gündem, 1× tarih (Atatürk, tarihleri doğrula) / "Bir Gün … Olsan" / telefon ipucu (build_ipucu.py).
 - Video 3: AMA'SI VAR / ikilem (1-2'den farklı sorular) / telefon ipucu, dönüşümlü.
 
-Kurallar: Bir video ASLA iki Instagram hesabına birden gitmez. Aynı hesaba giden videolar arası ≥20 dk. Gece Kuryesi YouTube'a yüklenmez. Kara Ada Feneri bırakıldı.
+Kurallar: Bir video ASLA iki Instagram hesabına birden gitmez. Aynı hesaba giden videolar arası ≥20 dk. Gece Kuryesi YouTube'a yüklenmez. **Kara Ada Feneri AKTİF (Hasan 6 Aralık'ta tekrar istedi): her gün 2 video alır (Video 2 20:20 + Video 3 ertesi gün 13:00). Instagram hedefi atlanırsa eksik say ve tamamla. Her YouTube Shorts'u bir Instagram hesabına da gitsin (izlenme artsın).**
 
 ## 1. Kontrol (ücretsiz)
 `vidiq_social_post_list` (bugün → 6 gün sonrası). Planlı olanı tekrar yapma, sadece eksikleri yap. Uzun video günü değilse uzun video yapma. `vidiq_balance`, `ElevenLabs account_get_usage`.
