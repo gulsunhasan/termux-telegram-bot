@@ -14,6 +14,8 @@ SEED=int(arg("--seed",7)); OUT=arg("--out","pitircik_surpriz_balonlar.mp4"); TUR
 random.seed(SEED)
 ANIM=list("🐶🐱🐰🦁🐵🐼🐸🐧🐘🦒🐢🐙🦄🐝🦋🐠🐤🐮🐷🐻🦊🐨🐯🦓🐳🦀🐞🐌🦔🐹")
 GIFT=list("🍎🍌🍓🍉🍇🧁🍭🚗🚂🚀⚽🪁🎈🧸🎨🥁🍩🍒🚁⛵")
+if "--tasit" in ARGS:  # Toy Cars: hayvan/hediye yerine taşıtlar
+    ANIM=["🚗","🚌","🚓","🚒","🚜","🚂","✈️","🚁","🚀","⛵","🚑","🚕","🏎️","🚲","🛵","🚙"]; GIFT=ANIM[:]
 COL=["#ef3b36","#ffcc00","#2f80ed","#27ae60","#ff8a00","#8e44ad","#ff6fa9","#00bcd4"]
 FONT="data:font/ttf;base64,"+base64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","sen-sec","fonts","Anton.ttf"),"rb").read()).decode()
 def pit(s=1):
