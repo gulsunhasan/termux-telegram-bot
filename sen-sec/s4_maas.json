@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_9_maas.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "MAAŞ YATTI<br>TEK ŞEY SEÇ 💸",
+ "hook_alt": "Maaşla tek şey yapabilirsin… ama her birinin bir AMA'sı var 😏",
+ "soru": "Maaş gününde hangisi?",
+ "secenekler": [
+  [
+   "🍽️",
+   "RESTORAN",
+   "en sevdiğin yerde ziyafet",
+   "AMA bütün masanın hesabı senden"
+  ],
+  [
+   "🛍️",
+   "ALIŞVERİŞ",
+   "sepetteki her şey",
+   "AMA kargo 3 hafta sürüyor"
+  ],
+  [
+   "✈️",
+   "TATİL",
+   "hafta sonu kaçamağı",
+   "AMA dönüş uçağı pazartesi 06:00"
+  ],
+  [
+   "🏦",
+   "BİRİKİM",
+   "hepsi kenara",
+   "AMA ay sonuna kadar makarna"
+  ]
+ ],
+ "bilgi": "Türkiye'de memur maaşları her ayın 15'inde yatar.",
+ "metin": {
+  "hk": "Maaş yattı! Ama her seçeneğin bir aması var.",
+  "in": [
+   "Bir: restoranda ziyafet...",
+   "İki: sepetteki her şey...",
+   "Üç: hafta sonu tatil...",
+   "Dört: hepsini biriktir..."
+  ],
+  "am": [
+   "ama bütün hesap senden.",
+   "ama kargo üç hafta.",
+   "ama dönüş pazartesi sabah altıda!",
+   "ama ay sonuna kadar makarna."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 3.76,
+  "in": [
+   2.4,
+   2.28,
+   2.16,
+   2.12
+  ],
+  "am": [
+   2.0,
+   1.76,
+   2.6,
+   2.2
+  ],
+  "gr": 3.58
+ }
+}

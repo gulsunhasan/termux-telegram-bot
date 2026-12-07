@@ -215,3 +215,19 @@ ALARM TEK SEFER | 5 KEZ ERTELE
 Android pil: koyu tema / ekran zaman aşımı / pil tasarrufu / pil kullanımı
 ## uzun_kis_061.json -> uzun_60_kis.mp4 (6 Aralık 21:00, Uzun 1, Kış ve Yılbaşı 60 Zor Seçim, build_uzun3.py)
 60 kış/yılbaşı sorusu, 6 bölüm (sofra, yılbaşı, kar-soğuk, tatil, evde kış, final) — ayrıntı uzun_kis_061.json
+## g_071.json -> gerilim_ikilem_071.mp4 (7 Aralık 20:00, Video 1)
+GECE 03:00 KAPI ZİLİ | TELEFONA MESAJ senin numaran
+BOŞ EVDE ÇAYDANLIK | MERDİVENDEN TOP
+FIRTINADA DAĞ EVİ | FIRTINADA ARABA el izi
+BEBEK TELSİZİ ninni | AKILLI HOPARLÖR fısıltı
+ESKİ KASET 1990 | ESKİ GÜNLÜK yarının tarihi
+GPS VARDINIZ orman | TAKSİCİ ADRESİ BİLİYOR
+## s4_maas.json -> amasi_var_9_maas.mp4 (7 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: MAAŞ GÜNÜ | restoran (hesap senden) / alışveriş (kargo 3 hafta) / tatil (dönüş pzt 06:00) / birikim (ay sonu makarna)
+## h_081.json -> hangisi_10_kisaksami.mp4 (8 Aralık 13:00, Video 3)
+KOMBİ 26 | KOMBİ 18
+YILBAŞI EVDE | YILBAŞI DIŞARIDA
+MERCİMEK ÇORBASI | TARHANA ÇORBASI
+KAR YAĞARKEN UYUMAK | KAR TOPU
+PATLAMIŞ MISIR | KÖZDE PATATES
+3 GÜN KIŞ UYKUSU | 1 SAAT KIŞ GÜNEŞİ
