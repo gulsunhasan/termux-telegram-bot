@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_10_elektrik.mp4",
+ "tema": "gerilim",
+ "muzik": 0.35,
+ "hook": "GECE YARISI 🕛<br>ELEKTRİK KESİLDİ",
+ "hook_alt": "4 seçeneğin var… hepsinin bir AMA'sı var 😨",
+ "soru": "Ne yaparsın?",
+ "secenekler": [
+  [
+   "🕯️",
+   "MUM YAK",
+   "sıcak, sakin ışık",
+   "AMA söndürünce yine yanıyor"
+  ],
+  [
+   "🔦",
+   "EL FENERİ",
+   "en güçlü ışık",
+   "AMA pil yüzde 5"
+  ],
+  [
+   "📱",
+   "TELEFON",
+   "fener + internet",
+   "AMA bilinmeyen numara arıyor"
+  ],
+  [
+   "🚪",
+   "KOMŞUYA GİT",
+   "yan daire çok yakın",
+   "AMA kapıda senin ayakkabıların"
+  ]
+ ],
+ "bilgi": "Karanlıkta gözün tam uyum sağlaması 20-30 dakika sürer.",
+ "metin": {
+  "hk": "Gece yarısı elektrik kesildi! Hepsinin bir aması var.",
+  "in": [
+   "Bir: mum yak...",
+   "İki: el feneri...",
+   "Üç: telefon ışığı...",
+   "Dört: komşuya git..."
+  ],
+  "am": [
+   "ama söndürünce yine yanıyor.",
+   "ama pil yüzde beş.",
+   "ama bilinmeyen numara arıyor.",
+   "ama kapısında senin ayakkabıların var."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.16,
+  "in": [
+   1.92,
+   1.92,
+   1.88,
+   2.0
+  ],
+  "am": [
+   2.24,
+   1.84,
+   2.0,
+   2.52
+  ],
+  "gr": 3.72
+ }
+}
