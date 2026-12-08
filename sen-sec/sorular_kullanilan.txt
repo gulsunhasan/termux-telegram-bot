@@ -231,3 +231,14 @@ MERCİMEK ÇORBASI | TARHANA ÇORBASI
 KAR YAĞARKEN UYUMAK | KAR TOPU
 PATLAMIŞ MISIR | KÖZDE PATATES
 3 GÜN KIŞ UYKUSU | 1 SAAT KIŞ GÜNEŞİ
+## s4_elektrik.json -> amasi_var_10_elektrik.mp4 (8 Aralık 20:00, Video 1, AMA'SI VAR gerilim, sesli Celil)
+AMA'SI VAR: GECE YARISI ELEKTRİK KESİLDİ | mum (söndürünce yine yanıyor) / el feneri (pil %5) / telefon (bilinmeyen numara) / komşu (kapıda senin ayakkabıların)
+## h_091.json -> hangisi_11_yilbasi.mp4 (8 Aralık 20:20, Video 2)
+YILBAŞI HİNDİSİ | EV MANTISI
+GERÇEK ÇAM AĞACI | PLASTİK ÇAM AĞACI
+GECE 12'DE HAVAİ FİŞEK | GECE 12'DE UYKU
+TOMBALA | PİŞTİ
+NOEL BABA KOSTÜMÜ | GEYİK BOYNUZU
+YENİ YIL KARARI SPOR | YENİ YIL KARARI TASARRUF
+## s4_cekilis.json -> amasi_var_11_cekilis.mp4 (9 Aralık 13:00, Video 3, AMA'SI VAR, sessiz)
+AMA'SI VAR: OFİSTE YILBAŞI ÇEKİLİŞİ | akıllı saat (kalk yürü) / el örgüsü atkı (müdürün annesi) / konser (yan koltuk patron) / hediye çeki (bu gece bitiyor)
