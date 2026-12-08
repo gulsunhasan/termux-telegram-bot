@@ -104,6 +104,7 @@ Program:
 - 6 Aralık: Surprise Eggs (1Jp2U9_uKrs) + 3 Shorts yüklendi → sıradaki uzun: 2) Toy Cars Color Surprise. Sen Seç uzun videoları build_uzun3.py ile (uzun_kis_061.json örnek; 60 tur, rd 7, bölüm kartları).
 - 7 Aralık (6 Ara 17:38 çalışması): Toy Cars Color Surprise (`--tasit` bayrağı eklendi) + 3 araba Shorts planlandı → sıradaki uzun: 3) Nursery Rhymes melodi derlemesi.
 - 8 Aralık (7 Ara 17:38 çalışması): Nursery Rhymes melodi derlemesi (seed 1208) + 3 Shorts planlandı → sıradaki uzun: 4) Count 1-10 / Balloon Pop Party.
+- 9 Aralık (8 Ara 17:38 çalışması): Balloon Pop Party (seed 1209, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 5) Lullaby (build_ninni.py, renk deniz/mor).
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
