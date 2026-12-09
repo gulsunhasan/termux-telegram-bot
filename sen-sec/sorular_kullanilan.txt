@@ -242,3 +242,16 @@ NOEL BABA KOSTÜMÜ | GEYİK BOYNUZU
 YENİ YIL KARARI SPOR | YENİ YIL KARARI TASARRUF
 ## s4_cekilis.json -> amasi_var_11_cekilis.mp4 (9 Aralık 13:00, Video 3, AMA'SI VAR, sessiz)
 AMA'SI VAR: OFİSTE YILBAŞI ÇEKİLİŞİ | akıllı saat (kalk yürü) / el örgüsü atkı (müdürün annesi) / konser (yan koltuk patron) / hediye çeki (bu gece bitiyor)
+## g_091.json -> gerilim_ikilem_091.mp4 (9 Aralık 20:00, Video 1, Gerilim İkilemi #7)
+OTELDE İKİNCİ ANAHTAR | RESEPSİYON ARIYOR
+KAMP ATEŞİ SÖNDÜ | ORMANDA ISLIK
+ESKİ EVDE ÇOCUK ÇİZİMİ | DUVARDA BOY ÇİZGİSİ
+GECE VARDİYASI kamerada sen | BOŞ OFİSTE KLAVYE SESİ
+TÜNELDE ARABA DURDU | SİSLİ KÖPRÜDE el sallayan
+ANNEN ARIYOR "NEREDESİN?" | KARDEŞİN UYUYOR mutfakta onun sesi
+## s4_kombi.json -> amasi_var_12_kombi.mp4 (9 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: KOMBİ BOZULDU | usta (3 gün sonra) / annene git (ne zaman evleniyorsun) / elektrikli soba (fatura kira kadar) / battaniye (kedi üstüne yattı)
+## ipucu_101.json -> ipucu_hafiza_dolu.mp4 (10 Aralık 13:00, Video 3, telefon ipucu)
+Android hafıza: önbellek / WhatsApp medya / Google Fotoğraflar yer aç / kullanılmayan uygulamalar
+## uzun_gerilim_091.json -> uzun_50_gerilim.mp4 (9 Aralık 21:00, Uzun 2, Gerilim İkilemleri 50 Soru, build_uzun3.py)
+50 gerilim sorusu, 5 bölüm (evde yalnız, gece yolda, telefon-internet, kış gecesi, final) — ayrıntı uzun_gerilim_091.json

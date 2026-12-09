@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_12_kombi.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "KOMBİ<br>BOZULDU! 🥶",
+ "hook_alt": "Dışarısı eksi 5… 4 seçeneğin var, hepsinin bir AMA'sı var 😏",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "🔧",
+   "USTA ÇAĞIR",
+   "işini bilen usta",
+   "AMA 3 gün sonra geliyor"
+  ],
+  [
+   "🏡",
+   "ANNENE GİT",
+   "sıcacık ev, sıcak çorba",
+   "AMA her sabah \"ne zaman evleniyorsun?\""
+  ],
+  [
+   "🔌",
+   "ELEKTRİKLİ SOBA",
+   "5 dakikada ısınırsın",
+   "AMA fatura kira kadar"
+  ],
+  [
+   "🛋️",
+   "BATTANİYE",
+   "koltukta film keyfi",
+   "AMA kedi üstüne yattı, kalkamıyorsun"
+  ]
+ ],
+ "bilgi": "Dünya Sağlık Örgütü kışın ev içi sıcaklığın en az 18 derece olmasını önerir.",
+ "metin": {
+  "hk": "Kışın ortasında kombi bozuldu! Hepsinin bir aması var.",
+  "in": [
+   "Bir: usta çağır...",
+   "İki: annene git...",
+   "Üç: elektrikli soba...",
+   "Dört: battaniye..."
+  ],
+  "am": [
+   "ama üç gün sonra geliyor.",
+   "ama her sabah ne zaman evleniyorsun sorusu.",
+   "ama fatura kira kadar.",
+   "ama kedi üstüne yattı."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.24,
+  "in": [
+   1.88,
+   1.84,
+   2.12,
+   1.88
+  ],
+  "am": [
+   1.84,
+   3.0,
+   1.88,
+   1.8
+  ],
+  "gr": 3.64
+ }
+}

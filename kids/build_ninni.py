@@ -7,7 +7,7 @@ from build_surpriz import pit, FONT
 ARGS=sys.argv[1:]; arg=lambda k,d=None: ARGS[ARGS.index(k)+1] if k in ARGS else d
 DK=int(ARGS[0]) if ARGS and ARGS[0].isdigit() else 60; OUT=arg("--out","pitircik_ninni_1saat.mp4")
 TEMA={"gece":("#0b1d3a","#2a3f7a"),"mor":("#1d0b3a","#5a3f8a"),"deniz":("#062a3a","#1f6a7a")}[arg("--renk","gece")]
-W,H,FPS,L=1280,720,24,60.0; random.seed(5)
+W,H,FPS,L=1280,720,24,60.0; random.seed(int(arg("--seed",5)))
 stars="".join(f'<div style="position:absolute;left:{random.randint(0,W)}px;top:{random.randint(0,H-260)}px;width:{(r:=random.choice([4,6,8,10]))}px;height:{r}px;border-radius:50%;background:#fff;box-shadow:0 0 {r*2}px #fffc;animation:tw {random.choice([3,4,5,6,10])}s ease-in-out {-random.uniform(0,6):.1f}s infinite"></div>' for _ in range(90))
 bigstars="".join(f'<div style="position:absolute;left:{x}px;top:{y}px;font-size:{s}px;animation:tw {d}s ease-in-out {-d/3:.1f}s infinite">⭐</div>' for x,y,s,d in [(150,90,46,6),(420,170,32,5),(980,120,40,10),(760,60,28,4),(1150,230,34,6)])
 clouds="".join(f'<div style="position:absolute;top:{y}px;left:0;width:{w}px;height:{w*.35}px;border-radius:999px;background:#ffffff{op};filter:blur(2px);animation:cloud {L/k}s linear {-L/k*o:.1f}s infinite"></div>' for y,w,op,k,o in [(120,300,"22",1,.1),(260,420,"18",2,.6),(60,220,"1a",3,.4)])
