@@ -22,7 +22,7 @@ Hedef: 500 → 1.000 abone + YouTube Partner. 1 Şubat 2027'den sonra: 8.000 saa
 | 2 POPÜLER | bugün 20:20 | YouTube + @karaadafeneri |
 | 3 EKSTRA | ertesi gün 13:00 | YouTube + @karaadafeneri |
 | Uzun 1 | Pazar 21:00 | Sezon özel: "Kış ve Yılbaşı Özel 60 Zor Seçim ❄️" (sonra en iyi giden Shorts temasının uzun hâli). build_ikilem2 yatay, 50-70 tur, 8-10 dk |
-| Uzun 2 | Çarşamba 21:00 | sırayla: c) "Gerilim İkilemleri 50 Soru" (önce bu) → a) "En Zor 50 Yemek Seçimi" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
+| Uzun 2 | Çarşamba 21:00 | sırayla: c) "Gerilim İkilemleri 50 Soru" (9 Aralık yapıldı, uzun_gerilim_091.json) → a) "En Zor 50 Yemek Seçimi" → (22 Aralık sonrası, ElevenLabs ≥3.000) b) "Telefonda 7/24 Telegram Botu Kurulumu" Celil sesli → a … |
 
 Haftalık dağılım:
 - Video 1: 3× Gerilim İkilemi (sessiz), 2× AMA'SI VAR gerilim, 1× Son Vagon #N (sesli; sıradaki #5; #4 seçimi A telsize cevap ver / B telsizi raylara at), 1× Gece Kuryesi Bölüm 5 (sesli, SADECE @gece.kuryesi.tv; o gün YouTube 20:00 yok; Emre, Serkan, Elif; 4. bölüm seçimi A depoya git / B paketi Elif'le aç).
@@ -105,6 +105,7 @@ Program:
 - 7 Aralık (6 Ara 17:38 çalışması): Toy Cars Color Surprise (`--tasit` bayrağı eklendi) + 3 araba Shorts planlandı → sıradaki uzun: 3) Nursery Rhymes melodi derlemesi.
 - 8 Aralık (7 Ara 17:38 çalışması): Nursery Rhymes melodi derlemesi (seed 1208) + 3 Shorts planlandı → sıradaki uzun: 4) Count 1-10 / Balloon Pop Party.
 - 9 Aralık (8 Ara 17:38 çalışması): Balloon Pop Party (seed 1209, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 5) Lullaby (build_ninni.py, renk deniz/mor).
+- 10 Aralık (9 Ara 17:38 çalışması): Lullaby 1 saat (build_ninni.py --renk deniz --seed 1210, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 6) 1 saatlik mega derleme (haftada 1) ya da 1) Surprise Eggs yeni seed.
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
