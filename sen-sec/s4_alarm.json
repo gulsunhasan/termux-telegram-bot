@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_13_alarm.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "KIŞ SABAHI<br>ALARM ÇALDI!",
+ "hook_alt": "Dışarısı eksi 3, yorgan sıcacık… 4 seçeneğin var, hepsinin bir AMA'sı var",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "😴",
+   "5 DK DAHA",
+   "yorgan cennet gibi",
+   "AMA gözünü açınca 50 dk geçmiş"
+  ],
+  [
+   "🚿",
+   "HEMEN KALK",
+   "güne erken başla",
+   "AMA sıcak su bitmiş"
+  ],
+  [
+   "🤒",
+   "HASTAYIM DE",
+   "bütün gün yatakta",
+   "AMA müdür aynı apartmanda"
+  ],
+  [
+   "🚕",
+   "TAKSİ ÇAĞIR",
+   "kapıdan kapıya",
+   "AMA şoför 1 saat futbol anlatıyor"
+  ]
+ ],
+ "bilgi": "Uyku uzmanları yetişkinler için gecede 7-9 saat uyku önerir.",
+ "metin": {
+  "hk": "Kış sabahı, alarm çaldı! Hepsinin bir aması var.",
+  "in": [
+   "Bir: beş dakika daha...",
+   "İki: hemen kalk...",
+   "Üç: hastayım de...",
+   "Dört: taksi çağır..."
+  ],
+  "am": [
+   "ama uyanınca elli dakika geçmiş.",
+   "ama sıcak su bitmiş.",
+   "ama müdür aynı apartmanda.",
+   "ama şoför bir saat futbol anlatıyor."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 3.67,
+  "in": [
+   1.94,
+   1.6,
+   1.6,
+   1.73
+  ],
+  "am": [
+   2.57,
+   1.73,
+   2.15,
+   2.84
+  ],
+  "gr": 4.2
+ }
+}

@@ -255,3 +255,19 @@ AMA'SI VAR: KOMBİ BOZULDU | usta (3 gün sonra) / annene git (ne zaman evleniyo
 Android hafıza: önbellek / WhatsApp medya / Google Fotoğraflar yer aç / kullanılmayan uygulamalar
 ## uzun_gerilim_091.json -> uzun_50_gerilim.mp4 (9 Aralık 21:00, Uzun 2, Gerilim İkilemleri 50 Soru, build_uzun3.py)
 50 gerilim sorusu, 5 bölüm (evde yalnız, gece yolda, telefon-internet, kış gecesi, final) — ayrıntı uzun_gerilim_091.json
+## g_101.json -> gerilim_ikilem_101.mp4 (10 Aralık 20:00, Video 1, Gerilim İkilemi #8)
+ASANSÖR 13. KATTA (bina 12 katlı) | MERDİVENDEN AYAK SESİ
+KAPI ZİLİ GECE 3 | MUTFAKTA ÇAY DEMLENMİŞ
+SON OTOBÜS BOMBOŞ | DURAKTA KURU ŞEMSİYELİ ADAM
+KARDA AYAK İZLERİ | CAMDA İÇERİDEN EL İZİ
+TELEFONDA UYURKEN FOTOĞRAF | SESLİ MESAJ KENDİ SESİN
+KÖY EVİNDE KUYUDA RADYO | AHIRDA FENER
+## s4_alarm.json -> amasi_var_13_alarm.mp4 (10 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: KIŞ SABAHI ALARM | 5 dk daha (50 dk geçmiş) / hemen kalk (sıcak su bitmiş) / hastayım de (müdür aynı apartmanda) / taksi (şoför futbol anlatıyor)
+## h_111.json -> hangisi_12_kissabahi.mp4 (11 Aralık 13:00, Video 3, Hangisini Seçerdin #12)
+SICAK SALEP | SICAK BOZA
+SOBALI KÖY EVİ | KOMBİLİ DAİRE
+KAYAK TATİLİ | KAPLICA TATİLİ
+KAR TOPU SAVAŞI | KARDAN ADAM
+KESTANE KEBAP | FIRINDA AYVA
+YÜNLÜ ÇORAP | POLAR TERLİK
