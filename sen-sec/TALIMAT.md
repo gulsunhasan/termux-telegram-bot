@@ -106,6 +106,7 @@ Program:
 - 8 Aralık (7 Ara 17:38 çalışması): Nursery Rhymes melodi derlemesi (seed 1208) + 3 Shorts planlandı → sıradaki uzun: 4) Count 1-10 / Balloon Pop Party.
 - 9 Aralık (8 Ara 17:38 çalışması): Balloon Pop Party (seed 1209, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 5) Lullaby (build_ninni.py, renk deniz/mor).
 - 10 Aralık (9 Ara 17:38 çalışması): Lullaby 1 saat (build_ninni.py --renk deniz --seed 1210, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 6) 1 saatlik mega derleme (haftada 1) ya da 1) Surprise Eggs yeni seed.
+- 11 Aralık (10 Ara 17:38 çalışması): Surprise Eggs yeni seed (seed 1211, 45 sahne, kapak Playwright) + 3 yumurta Shorts planlandı → sıradaki uzun: 2) Toy Cars (yeni seed) ya da haftalık 6) mega derleme.
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
