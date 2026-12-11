@@ -1,0 +1,67 @@
+{
+ "out": "amasi_var_14_haftasonu.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "CUMA AKŞAMI<br>HAFTA SONU PLANI!",
+ "hook_alt": "2 gün tatil var… 4 seçeneğin var, hepsinin bir AMA'sı var",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "🛍️",
+   "AVM",
+   "sıcak, her şey var",
+   "AMA otoparkta 45 dk yer arıyorsun"
+  ],
+  [
+   "📺",
+   "EVDE DİZİ",
+   "pijama + battaniye",
+   "AMA internet tam final bölümünde gitti"
+  ],
+  [
+   "🍳",
+   "KÖY KAHVALTISI",
+   "serpme, sınırsız çay",
+   "AMA sabah 6'da yola çıkılıyor"
+  ],
+  [
+   "🍕",
+   "ARKADAŞLARLA",
+   "kahkaha garanti",
+   "AMA hesap yine sana kaldı"
+  ]
+ ],
+ "bilgi": "Türkiye'de pazar günü 1935'ten beri resmi hafta tatilidir.",
+ "metin": {
+  "hk": "Cuma akşamı, hafta sonu planı! Hepsinin bir aması var.",
+  "in": [
+   "Bir: AVM...",
+   "İki: evde dizi...",
+   "Üç: köy kahvaltısı...",
+   "Dört: arkadaşlarla..."
+  ],
+  "am": [
+   "ama otoparkta kırk beş dakika yer arıyorsun.",
+   "ama internet tam finalde gitti.",
+   "ama sabah altıda yola çıkılıyor.",
+   "ama hesap yine sana kaldı."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 4.16,
+  "in": [
+   2.08,
+   1.88,
+   2.04,
+   2.08
+  ],
+  "am": [
+   3.04,
+   2.36,
+   2.16,
+   1.96
+  ],
+  "gr": 3.56
+ }
+}

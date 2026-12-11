@@ -1,0 +1,34 @@
+{
+ "out": "amasi_var_15_yilbasi.mp4",
+ "tema": "gunluk",
+ "hook": "YILBAŞI GECESİ<br>NEREDESİN? 🎄",
+ "hook_alt": "4 seçeneğin var… ama hepsinin bir AMA'sı var",
+ "soru": "Hangisini seçerdin?",
+ "secenekler": [
+  [
+   "🎆",
+   "MEYDANDA",
+   "havai fişek, kalabalık",
+   "AMA dönüşte 2 saat taksi bekliyorsun"
+  ],
+  [
+   "👨‍👩‍👧",
+   "AİLEYLE EVDE",
+   "sofra full, tombala",
+   "AMA dayın aynı fıkrayı 5. kez anlatıyor"
+  ],
+  [
+   "🏔️",
+   "DAĞ EVİ",
+   "şömine, kar manzarası",
+   "AMA yol kapandı, 3 gün çıkamıyorsun"
+  ],
+  [
+   "😴",
+   "ERKEN UYU",
+   "yeni yıla dinç başla",
+   "AMA komşu tam 00:00'da davul çalıyor"
+  ]
+ ],
+ "bilgi": "1 Ocak Türkiye'de resmi tatildir; miladi takvime 1926'da geçildi."
+}

@@ -271,3 +271,14 @@ KAYAK TATİLİ | KAPLICA TATİLİ
 KAR TOPU SAVAŞI | KARDAN ADAM
 KESTANE KEBAP | FIRINDA AYVA
 YÜNLÜ ÇORAP | POLAR TERLİK
+## g_111.json -> gerilim_ikilem_111.mp4 (11 Aralık 20:00, Video 1, Gerilim İkilemi #9)
+BEBEK TELSİZİ FISILDIYOR | ÇATIDA AYAK SESİ
+MARKETTE SON MÜŞTERİ | OTOPARKTA ARABAN motor sıcak
+ESKİ FOTOĞRAF ALBÜMÜ aynı adam | DOLAPTA YENİ KIYAFET
+GECE NÖBETİ HASTANE zil | MORG KATI ASANSÖR
+ÇOCUK ODASI OYUNCAK pilsiz | BODRUMDA KAPI içeriden kilitli
+YILBAŞI HEDİYESİ senin el yazın | AĞACIN ALTINDA ıslak izler
+## s4_haftasonu.json -> amasi_var_14_haftasonu.mp4 (11 Aralık 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: HAFTA SONU PLANI | AVM (otopark 45 dk) / evde dizi (internet finalde gitti) / köy kahvaltısı (sabah 6) / arkadaşlar (hesap sana)
+## s4_yilbasi.json -> amasi_var_15_yilbasi.mp4 (12 Aralık 13:00, Video 3, AMA'SI VAR sessiz)
+AMA'SI VAR: YILBAŞI GECESİ | meydan (2 saat taksi) / aileyle (dayının fıkrası) / dağ evi (yol kapandı) / erken uyu (komşu davul)
