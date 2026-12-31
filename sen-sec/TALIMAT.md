@@ -108,6 +108,8 @@ Program:
 - 10 Aralık (9 Ara 17:38 çalışması): Lullaby 1 saat (build_ninni.py --renk deniz --seed 1210, kapak Playwright) + 3 Shorts planlandı → sıradaki uzun: 6) 1 saatlik mega derleme (haftada 1) ya da 1) Surprise Eggs yeni seed.
 - 11 Aralık (10 Ara 17:38 çalışması): Surprise Eggs yeni seed (seed 1211, 45 sahne, kapak Playwright) + 3 yumurta Shorts planlandı → sıradaki uzun: 2) Toy Cars (yeni seed) ya da haftalık 6) mega derleme.
 - 12 Aralık (11 Ara 17:38 çalışması): Toy Cars yeni seed (seed 1212, --tasit, 45 sahne, kapak Playwright) + 3 araba Shorts planlandı → sıradaki uzun: 3) Nursery Rhymes (yeni seed) ya da haftalık 6) mega derleme.
+- 1 Ocak (31 Ara 17:38 çalışması; 12-30 Aralık arası üretim yok): Nursery Rhymes yeni seed (10101, 45 sahne) + 3 Shorts (seed 10102-10104), kapak Playwright → sıradaki uzun: haftalık 6) mega derleme ya da 4) Count 1-10 / Balloon Pop Party (yeni seed).
+- 31 Aralık notları: Windsor ücretsiz planda okuma kapalı (2 hesap bağlı), ama `youtube_reply_to_comment` YAZMA çalışıyor; yorumları vidIQ `vidiq_video_comments` ile oku. build_ikilem2/build_secim4 artık `"devami"` alanını destekliyor. Son uzun videolar: K_dieC7fwpQ (50 Gerilim), rzQKdAqf7VE (60 Kış).
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
 - Ayda 1 tane 1 saatlik derleme ("Pıtırcık Mega Compilation 1 Hour").
 Çalışma: `cd kids`, render 15 dk video ~10 dk sürer (nohup + bekle). Barındırma: kids/out/, push video-assets (100 MB altı).
