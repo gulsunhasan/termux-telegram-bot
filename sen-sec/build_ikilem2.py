@@ -36,7 +36,8 @@ def page(i, show_b):
             + f"<div class='{bcls}'><div class='lab'>B</div><div class='opt'>{b}</div><div class='sub'>{sb}</div></div>"
             + ("<div class='cnt'></div>" if show_b else "") + "</body></html>")
 outro = (f"<html><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='big'>SEN NE<br>SEÇTİN?</div>"
-         f"<div class='mid'>Yorumlara yaz:<br><span style='font:400 110px Anton;color:{T['acc']};letter-spacing:8px'>A B B A B</span><br>{cfg.get('soru','Hangisi en zordu?')} 👇</div></body></html>")
+         f"<div class='mid'>Yorumlara yaz:<br><span style='font:400 110px Anton;color:{T['acc']};letter-spacing:8px'>A B B A B</span><br>{cfg.get('soru','Hangisi en zordu?')} 👇"
+         + (f"<br><br><span style='color:{T['acc']}'>{cfg['devami']}</span>" if cfg.get("devami") else "") + "</div></body></html>")
 os.makedirs(TMP, exist_ok=True)
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={"width": W, "height": H})

@@ -282,3 +282,19 @@ YILBAŞI HEDİYESİ senin el yazın | AĞACIN ALTINDA ıslak izler
 AMA'SI VAR: HAFTA SONU PLANI | AVM (otopark 45 dk) / evde dizi (internet finalde gitti) / köy kahvaltısı (sabah 6) / arkadaşlar (hesap sana)
 ## s4_yilbasi.json -> amasi_var_15_yilbasi.mp4 (12 Aralık 13:00, Video 3, AMA'SI VAR sessiz)
 AMA'SI VAR: YILBAŞI GECESİ | meydan (2 saat taksi) / aileyle (dayının fıkrası) / dağ evi (yol kapandı) / erken uyu (komşu davul)
+## g_311.json -> gerilim_ikilem_311.mp4 (31 Aralık 20:00, Video 1, Gerilim İkilemi #10 Yılbaşı)
+GERİ SAYIMDA ELEKTRİK GİTTİ | HAVAİ FİŞEK PATLADI camda yüz
+SOFRADA FAZLA TABAK | AĞACIN ALTINDA FAZLA HEDİYE
+00:00'DA MESAJ | 00:00'DA KAPI ÇALDI
+TOMBALA senin yaşın | TOPLU FOTOĞRAF bir kişi fazla
+KARDAN ADAM yaklaşıyor | BACADAN SES baca yok
+SAAT 23:59'DA TAKILDI | TV'DE GERİ SAYIM adını söyledi
+## s4_dilek.json -> amasi_var_16_dilek.mp4 (31 Aralık 20:20, Video 2, AMA'SI VAR sessiz; ElevenLabs ücretsiz kuyruk doluydu)
+AMA'SI VAR: 2027 DİLEĞİN | çift maaş (akraba borç) / bedava tatil (patron) / temiz ev (misafir) / duran zaman (pazartesi sabahı)
+## h_011.json -> hangisi_13_yeniyil.mp4 (1 Ocak 13:00, Video 3, Hangisini Seçerdin #13)
+HER GÜN 1.000 TL | BUGÜN 300.000 TL
+BÜTÜN GÜN PİJAMA | 1 OCAK YÜRÜYÜŞÜ
+DÜNDEN KALAN YEMEKLER | SIFIRDAN KAHVALTI
+2027'DE YENİ TELEFON | 2027'DE YENİ ŞEHİR
+HER CUMA TATİL | YAZIN 3 AY TATİL
+GEÇEN YILI TEKRAR YAŞA | 2037'YE BİR BAKIŞ

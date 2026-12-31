@@ -48,7 +48,8 @@ def opt(i, ama):
               + f"<div class='prog'>{i+1} / {N}</div>")
 grid = H_(f"<div class='c q'>{cfg.get('soru','Hangisini seçerdin?')}</div><div class='grid'>"
           + "".join(f"<div class='g'><div class='n'>{i+1}</div><div class='e'>{s[0]}</div><div class='t'>{s[1]}</div></div>" for i, s in enumerate(S))
-          + f"</div><div class='c yaz'>NUMARANI YAZ 👇</div>" + (f"<div class='c bilgi'>{cfg['bilgi']}</div>" if cfg.get("bilgi") else ""))
+          + f"</div><div class='c yaz'>NUMARANI YAZ 👇</div>" + (f"<div class='c bilgi'>{cfg['bilgi']}</div>" if cfg.get("bilgi") else "")
+          + (f"<div class='c bilgi' style='top:1715px;font-weight:700;color:{T['acc']}'>{cfg['devami']}</div>" if cfg.get("devami") else ""))
 TMP = "tmp_" + os.path.splitext(os.path.basename(cfg["out"]))[0]; os.makedirs(TMP, exist_ok=True)
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={"width": W, "height": H})
