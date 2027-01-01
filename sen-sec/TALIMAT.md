@@ -3,6 +3,28 @@ name: sen-sec-video
 description: Hasan Gülsün'ün "Sen Seç TV" YouTube kanalı ve Instagram hesapları için günlük Shorts + haftalık uzun video üretme, Canva kapağı, Celil sesi, yükleme, yorum cevaplama ve analiz kuralları. Günlük video görevi çalışırken veya Hasan kanal/video işi istediğinde kullan.
 ---
 
+# ⭐ YENİ DÜZEN (1 Ocak 2027, Hasan'ın kararı — aşağıdaki eski kurallarla çelişirse BU geçerli)
+- SEÇMELİ VİDEOLAR BIRAKILDI: Hangisini Seçerdin, AMA'SI VAR, Gerilim İkilemi ve uzun ikilem videoları bir daha yapılmaz. Aşağıdaki "Program", "Haftalık dağılım" ve 2-3. bölümler yalnızca arşivdir. Yayındaki eski seçmeli videolara dokunma.
+- ANA KANAL = GECE KURYESİ. 1. Bölüm (hU4u_FX9Ecc) 21 bin izlendi; 2. ve 3. bölümler ilk günlerinde 576 ve 1.550. YouTube'a da yüklenir (eski "YouTube'a yüklenmez" kuralı geçersiz). Gün aşırı 1 bölüm, 13:00 (İstanbul), YouTube + @gece.kuryesi.tv. 2 ve 3 Ocak dolu.
+- PITIRCIK = yapay zekâ 3D çizgi film. Gece Kuryesi üretilmeyen günlerde 1 adet hikâyeli Shorts. Eski balon/yumurta Shorts'ları (0-2 izlenme) yapılmaz. Günlük uzun video (build_surpriz.py) sürer.
+- Kredi: günde en fazla 1 yapay zekâ videosu; 150'nin altına inme.
+
+## Gece Kuryesi üretimi (vidiq_generate_video, minimax-h3, 15 sn, 9:16)
+1. Bölümün tutan yapısı: sıradan teslimat → tek cümlelik imkânsız bilgi → sessiz ürperti. Kurye: "Amca, siparişiniz geldi." / Yaşlı adam: "Evladım, ben sipariş vermedim ki..." / "Nermin Hanım vermiş." / "Nermin üç yıl önce öldü." / koridor lambası kendi kendine yanar, duvarda kadın gölgesi.
+- Her bölüm tek başına anlaşılsın; ilk cümle ilk yarım saniyede; en çok 4 kısa replik; kovalamaca yerine kapı önü/apartman gerilimi; kan yok; son karede cevapsız soru.
+- Prompt iskeleti: "Photorealistic live-action Turkish mystery series, real human actors, 35mm lens, low-key warm dim lighting, natural skin texture. Not animation. No on-screen text, subtitles, logos. All dialogue in Turkish, native pronunciation, accurate lip sync." + karakterler + Shot 1-4 zamanlı (0-4s…) + Sound.
+- KURYE: 27 yaşında, kıvırcık koyu saç, kısa koyu sakal, düz siyah fermuarlı mont. Önceki iş promptları: vidiq_job_poll job_4facb6cb-d659-4b2d-ba3f-92276081e740 (2. bölüm), job_459f07e2-01c0-451f-8a09-6f807604d4c6.
+- Başlık: merak uyandıran replik + "Gece Kuryesi #shorts". Açıklama: bir soru + "Yapay zekâ ile üretilmiş kurgu dizi."
+
+## Pıtırcık 3D üretimi
+- vidiq_generate_video, minimax-h3, 15 sn, 9:16, ingredients: https://raw.githubusercontent.com/gulsunhasan/termux-telegram-bot/video-assets/kids/pitircik_profil.png , captions off, voiceover off_not_suited, lookIntent described.
+- Örnek prompt ve sonuç: job_8a92b1fb-24ab-41fc-befc-7c60a996f685 (yumurtadan civciv çıkıyor; temiz çıktı). Karakter ve stil paragraflarını aynen kullan, yalnızca hikâyeyi değiştir. Kürk dokusu sahneler arası oynadı: "same smooth soft peach-skin texture in every shot" ekle.
+- Her bölüm: merak → küçük sorun → tatlı sürpriz → birlikte dans. Konuşma, yazı, korkutucu öğe, tehlikeli davranış yok. Konular: kayıp yavru ördek, gökkuşağı kaydırağı, balonla uçan kedi, kardan adam, banyo köpükleri, uyuyamayan yıldız.
+- Taslak 480p (45) → kontrol: vidiq_video_watch videoUrl (5) → iyi ise vidiq_media_upscale 1080p (30).
+- Ağ izni olmadığı için videogen.vidiq.com shell'den indirilemez; vidiq_video_upload url= ile doğrudan al.
+
+---
+
 # Sen Seç TV — günlük video işi
 
 Hasan'a HER ZAMAN Türkçe ve KISA yaz (rapor en fazla 3 satır). Yükleme, paylaşma ve kanal adına yorum cevaplama izni var; ayrıca onay isteme. YouTube videoları HER ZAMAN herkese açık. Senaryo ve görselleri sen yazarsın. Ücretsiz/robotik ses (Piper vb.) KULLANMA; ses her zaman ElevenLabs "Celil".
