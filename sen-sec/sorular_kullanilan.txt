@@ -298,3 +298,19 @@ DÜNDEN KALAN YEMEKLER | SIFIRDAN KAHVALTI
 2027'DE YENİ TELEFON | 2027'DE YENİ ŞEHİR
 HER CUMA TATİL | YAZIN 3 AY TATİL
 GEÇEN YILI TEKRAR YAŞA | 2037'YE BİR BAKIŞ
+## g_012.json -> gerilim_ikilem_012.mp4 (1 Ocak 21:00, Video 1, Gerilim İkilemi #11 Gece Kuryesi Özel)
+ADRES KENDİ EVİN | ADRES MEZARLIK
+KASKINDA NEFES SESİ | AYNADA BİRİ VAR
+PAKET TIKIRDIYOR | PAKET HAFİFLİYOR
+NAVİGASYON GERİ DÖN | MÜŞTERİ niye iki kişi geldiniz
+KAPI ARALIK çocuk | ASANSÖR DURMUYOR her katta aynı kapı
+SON SİPARİŞ 03:33 | YORUM kurye hâlâ evde
+## s4_karar.json -> amasi_var_17_karar.mp4 (1 Ocak 20:20, Video 2, AMA'SI VAR sesli Celil)
+AMA'SI VAR: YENİ YIL KARARI | spor (5. kat, asansör bozuk) / erken kalk (komşu matkap) / para biriktir (aile yerini biliyor) / telefonu bırak (300 mesaj)
+## h_021.json -> hangisi_14_cumartesi.mp4 (2 Ocak 13:00, Video 3, Hangisini Seçerdin #14)
+ÖMÜR BOYU KİRASIZ EV | ÖMÜR BOYU BEDAVA YAKIT
+3 SAAT UYKU YETSİN | HİÇ HASTA OLMA
+KUMANDA HEP SENDE | SON DİLİM HEP SENİN
+KOMŞUN DAVULCU | KOMŞUN TADİLATTA
+HERKESİN ADINI UNUT | HERKES ADINI UNUTSUN
+PAZARTESİ YOK OLSUN | PAZAR 48 SAAT OLSUN

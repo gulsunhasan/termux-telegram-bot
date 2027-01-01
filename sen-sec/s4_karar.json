@@ -1,0 +1,68 @@
+{
+ "out": "amasi_var_17_karar.mp4",
+ "tema": "gunluk",
+ "muzik": 0.35,
+ "hook": "YENİ YIL<br>KARARINI SEÇ!",
+ "hook_alt": "4 karar var… ama hepsinin bir AMA'sı var",
+ "soru": "Hangisini seçerdin?",
+ "devami": "Devamı uzun videoda 👆",
+ "secenekler": [
+  [
+   "🏋️",
+   "SPORA BAŞLA",
+   "1 yıllık üyelik hazır",
+   "AMA salon 5. katta, asansör bozuk"
+  ],
+  [
+   "⏰",
+   "ERKEN KALK",
+   "her sabah 05:00",
+   "AMA komşu 04:00'te matkaba başlıyor"
+  ],
+  [
+   "🐷",
+   "PARA BİRİKTİR",
+   "kumbara doluyor",
+   "AMA yerini bütün aile biliyor"
+  ],
+  [
+   "📵",
+   "TELEFONU BIRAK",
+   "günde sadece 1 saat",
+   "AMA aile grubunda 300 mesaj var"
+  ]
+ ],
+ "bilgi": "Ocak ayının adı 1945'e kadar “Kânunusani” idi.",
+ "metin": {
+  "hk": "Yeni yıl kararını seç! Ama hepsinin bir aması var.",
+  "in": [
+   "Bir: spora başla...",
+   "İki: erken kalk...",
+   "Üç: para biriktir...",
+   "Dört: telefonu bırak..."
+  ],
+  "am": [
+   "ama salon beşinci katta, asansör bozuk.",
+   "ama komşu saat dörtte matkaba başlıyor.",
+   "ama yerini bütün aile biliyor.",
+   "ama aile grubunda üç yüz mesaj var."
+  ],
+  "gr": "Sen hangisini seçerdin? Numaranı yorumlara yaz!"
+ },
+ "sure": {
+  "hk": 3.85,
+  "in": [
+   2.15,
+   2.0,
+   1.85,
+   2.15
+  ],
+  "am": [
+   3.2,
+   2.85,
+   2.1,
+   2.7
+  ],
+  "gr": 3.9
+ }
+}
