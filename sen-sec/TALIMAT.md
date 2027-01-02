@@ -22,6 +22,12 @@ description: Hasan Gülsün'ün "Sen Seç TV" YouTube kanalı ve Instagram hesap
 - Her bölüm: merak → küçük sorun → tatlı sürpriz → birlikte dans. Konuşma, yazı, korkutucu öğe, tehlikeli davranış yok. Konular: kayıp yavru ördek, gökkuşağı kaydırağı, balonla uçan kedi, kardan adam, banyo köpükleri, uyuyamayan yıldız.
 - Taslak 480p (45) → kontrol: vidiq_video_watch videoUrl (5) → iyi ise vidiq_media_upscale 1080p (30).
 - Ağ izni olmadığı için videogen.vidiq.com shell'den indirilemez; vidiq_video_upload url= ile doğrudan al.
+- Yapılan hikâyeler (tekrar etme): yumurtadan civciv (2 Oca), burunsuz kardan adam + tavşan (3 Oca, job_1a6b7416-5a8f-43ec-a866-4fdafa4410f6). Sahneler arası nesneler (kozalak, kardan adamın boyu/şapkası) değişti: nesneleri her sahnede aynen tarif et.
+
+## Takvim ve notlar (2 Ocak çalışması)
+- Gece Kuryesi 3 ve 4 Ocak dolu → ilk boş gün 5 Ocak; sonra 7, 9, 11… Bölüm bir gün önceki çalışmada üretilir: 4 Oca çalışması → 5 Oca 13:00. Aradaki çalışmalar (3, 5, 7… Oca) Pıtırcık Shorts'u üretir. Hasan kendisi bölüm planladıysa takvimi kaydır.
+- Yorum cevabı: Windsor ücretsiz planda günde 10 yazma hakkı; dolarsa hata verir. vidiq_reply_to_comment Hasan'ın tek seferlik YouTube iznini bekliyor.
+- Cevap bekleyen yorum (izin/hak yoktu): Uv4ttWnPcAk, comment_id Ugw8VF-yJMuO53BNa794AaABAg ("Oyun adı nedir, yayınlandı mı").
 
 ---
 
@@ -132,6 +138,7 @@ Program:
 - 12 Aralık (11 Ara 17:38 çalışması): Toy Cars yeni seed (seed 1212, --tasit, 45 sahne, kapak Playwright) + 3 araba Shorts planlandı → sıradaki uzun: 3) Nursery Rhymes (yeni seed) ya da haftalık 6) mega derleme.
 - 1 Ocak (31 Ara 17:38 çalışması; 12-30 Aralık arası üretim yok): Nursery Rhymes yeni seed (10101, 45 sahne) + 3 Shorts (seed 10102-10104), kapak Playwright → sıradaki uzun: haftalık 6) mega derleme ya da 4) Count 1-10 / Balloon Pop Party (yeni seed).
 - 2 Ocak (1 Oca 17:38 çalışması): Balloon Pop Party yeni seed (10201, 45 sahne, kapak Playwright) + 3 Shorts (seed 10202-10204) → sıradaki uzun: 5) Lullaby (yeni renk/seed) ya da haftalık 6) mega derleme.
+- 3 Ocak (2 Oca 17:38 çalışması): Lullaby 1 saat (build_ninni.py --renk mor --seed 10301, kapak Playwright) → sıradaki uzun: haftalık 6) mega derleme ya da 1) Surprise Eggs (yeni seed).
 - 1 Ocak notu: Hasan kendi videolarını (oyun, Gece Kuryesi) de planlıyor; 20:00 doluysa Video 1 gerilim 21:00'e (uzun video günü 20:40) konur.
 - 31 Aralık notları: Windsor ücretsiz planda okuma kapalı (2 hesap bağlı), ama `youtube_reply_to_comment` YAZMA çalışıyor; yorumları vidIQ `vidiq_video_comments` ile oku. build_ikilem2/build_secim4 artık `"devami"` alanını destekliyor. Son uzun videolar: K_dieC7fwpQ (50 Gerilim), rzQKdAqf7VE (60 Kış).
 - Shorts: o günün uzun videosundan aynı sahne türüyle `--dikey` 30 sn, açıklamada "Full video on our channel ⭐".
