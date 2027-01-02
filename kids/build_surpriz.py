@@ -23,7 +23,7 @@ def pit(s=1):
 <div style="position:absolute;left:{135*s}px;top:0;width:{12*s}px;height:{55*s}px;background:#27ae60;border-radius:{6*s}px"></div>
 <div style="position:absolute;left:{80*s}px;top:{5*s}px;width:{60*s}px;height:{34*s}px;background:#2ecc71;border-radius:50% 0;transform:rotate(-15deg)"></div>
 <div style="position:absolute;left:{142*s}px;top:{5*s}px;width:{60*s}px;height:{34*s}px;background:#2ecc71;border-radius:0 50%;transform:rotate(15deg)"></div>
-<div style="position:absolute;left:0;top:{45*s}px;width:{300*s}px;height:{275*s}px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 28%,#fff8,#ff8a5c 45%,#ff6b6b)">
+<div style="position:absolute;left:0;top:{45*s}px;width:{300*s}px;height:{275*s}px;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 35% 28%,#ffc9a3,#ff8a5c 45%,#ff6b6b)">
 <div class="eye" style="position:absolute;left:{62*s}px;top:{95*s}px;width:{58*s}px;height:{70*s}px;border-radius:50%;background:#fff"><div style="margin:{18*s}px 0 0 {18*s}px;width:{32*s}px;height:{40*s}px;border-radius:50%;background:#222"></div></div>
 <div class="eye" style="position:absolute;left:{180*s}px;top:{95*s}px;width:{58*s}px;height:{70*s}px;border-radius:50%;background:#fff"><div style="margin:{18*s}px 0 0 {10*s}px;width:{32*s}px;height:{40*s}px;border-radius:50%;background:#222"></div></div>
 <div style="position:absolute;left:{110*s}px;top:{178*s}px;width:{80*s}px;height:{42*s}px;background:#c0392b;border-radius:0 0 {50*s}px {50*s}px"></div>
